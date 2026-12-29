@@ -1,0 +1,2493 @@
+# Translation for Mila WP Reset
+# This file is distributed under the GPL-2.0-or-later license.
+msgid ""
+msgstr ""
+"Project-Id-Version: Mila WP Reset 1.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 17:59+0000\n"
+"PO-Revision-Date: 2026-12-23 17:59+0000\n"
+"Last-Translator: Mila WP Reset\n"
+"Language-Team: Serbian\n"
+"Language: sr_RS\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Mila WP Reset dev/tools/build-translations.php\n"
+
+#. %s: compact elapsed time, e.g. "2d 4h".
+#: includes/utils/class-time-formatter.php:51
+msgid "%s ago"
+msgstr "%s пре"
+
+#: includes/services/class-tools-catalog.php:544
+msgid "(active)"
+msgstr "(активан)"
+
+#: templates/partials/tab-collections.php:41
+msgid "1. Select tools"
+msgstr "1. Изаберите алате"
+
+#: templates/partials/tab-collections.php:78
+msgid "2. Schedule"
+msgstr "2. Распоред"
+
+#: templates/partials/tab-collections.php:96
+msgid "3. Name and save"
+msgstr "3. Именујте и сачувајте"
+
+#: templates/partials/tab-help.php:117
+msgid "37 small, focused cleanup tasks such as deleting spam comments, emptying the uploads folder, removing transients or resetting user roles."
+msgstr "37 малих, фокусираних задатака чишћења као што су брисање нежељених коментара, пражњење фасцикле за отпремање, уклањање транзијената или ресетовање корисничких улога."
+
+#: templates/partials/tab-settings.php:43
+msgid "37 targeted cleanup tools with live item counts"
+msgstr "37 циљаних алата за чишћење са живим бројем ставки"
+
+#: templates/partials/tab-collections.php:26
+msgid "A collection groups several tools so they can be run together with one click, or automatically on a daily, weekly or monthly schedule through WP-Cron."
+msgstr "Колекција групише неколико алата тако да се могу покренути заједно једним кликом или аутоматски по дневном, недељном или месечном распореду кроз WP-Cron."
+
+#: templates/partials/tab-help.php:132
+msgid "A collection is a saved list of tools that run together with one click. Build it once and reuse it whenever you need a quick clean-up."
+msgstr "Колекција је сачувана листа алата који се покрећу заједно једним кликом. Направите га једном и поново га користите кад год вам је потребно брзо чишћење."
+
+#: templates/partials/tab-help.php:284
+msgid "A must-use plugin placed in wp-content/mu-plugins. It is loaded automatically and cannot be deactivated from the dashboard."
+msgstr "MU додатак смештен у wп-цонтент/му-плугинс. Учитава се аутоматски и не може се деактивирати са контролне табле."
+
+#: templates/partials/tab-help.php:268
+msgid "A saved copy of every database table that uses your WordPress table prefix at one moment in time. It does not include files."
+msgstr "Сачувана копија сваке табеле базе података која користи ваш WordPress префикс табела у једном тренутку. Не укључује датотеке."
+
+#: templates/partials/tab-help.php:104
+msgid "A snapshot contains database tables only - not images or theme/plugin files."
+msgstr "Снимак садржи само табеле базе података - не и слике или датотеке тема и додатака."
+
+#: templates/partials/tab-snapshots.php:42
+msgid "A snapshot is a full copy of every database table using the WordPress table prefix. Restore it to rewind your database; files are not included, so snapshots do not replace full backups."
+msgstr "Снимак је пуна копија сваке табеле базе података која користи WordPress префикс табела. Вратите га да бисте базу података вратили на претходно стање; датотеке нису обухваћене, па снимци не замењују пуне резервне копије."
+
+#: templates/partials/tab-help.php:288
+msgid "A special file in wp-content that replaces a WordPress feature, for example object-cache.php or advanced-cache.php."
+msgstr "Посебна датотека у wп-цонтент која замењује функцију WordPress, на пример објецт-цацхе.пхп или адванцед-цацхе.пхп."
+
+#: templates/partials/tab-help.php:260
+msgid "A spreadsheet-like structure inside the database. WordPress core uses tables such as posts, options and users."
+msgstr "Структура слична табели унутар базе података. WordPress језгро користи табеле као што су постови, опције и корисници."
+
+#: templates/partials/tab-help.php:292
+msgid "A table created by a theme or plugin that uses your WordPress prefix but is not part of WordPress core."
+msgstr "Табела коју је направила тема или додатак који користи ваш WordPress префикс, али није део WordPress језгра."
+
+#: templates/partials/tab-settings.php:30
+msgid "About this plugin"
+msgstr "О овом додатку"
+
+#: templates/partials/reset/custom-reset.php:52 templates/partials/reset/custom-reset.php:134
+msgid "Activate"
+msgstr "Активирај"
+
+#. %s: theme name.
+#. %s: plugin name.
+#: templates/partials/reset/custom-reset.php:83 templates/partials/reset/custom-reset.php:168
+msgid "Activate %s"
+msgstr "Активирај %s"
+
+#: templates/partials/reset/custom-reset.php:72 templates/partials/reset/custom-reset.php:154
+msgid "Active"
+msgstr "Активно"
+
+#: includes/services/class-common-service.php:96
+msgid "Active plugins"
+msgstr "Активни додаци"
+
+#: includes/services/class-common-service.php:88
+msgid "Active theme"
+msgstr "Активна тема"
+
+#: includes/admin/class-admin-page.php:300 templates/partials/reset/custom-reset.php:289
+msgid "Admin email"
+msgstr "Админ имејл"
+
+#: templates/partials/reset/full-reset.php:42 templates/partials/reset/site-reset.php:42
+msgid "All Administrator accounts"
+msgstr "Сви администраторски налози"
+
+#: templates/partials/reset/full-reset.php:32
+msgid "All database data: posts, pages, comments, options, non-administrator users and custom tables"
+msgstr "Сви подаци базе података: постови, странице, коментари, опције, корисници који нису администратори и прилаго?ене табеле"
+
+#: templates/partials/reset/full-reset.php:34
+msgid "All themes and all plugins except Mila WP Reset"
+msgstr "Све теме и сви додаци осим Mila WP Reset"
+
+#: templates/partials/sidebar.php:52
+msgid "All tools"
+msgstr "Сви алати"
+
+#. 1: frequency, 2: site date and time.
+#: includes/services/class-automation-service.php:385
+msgid "Auto snapshot (%1$s) - %2$s"
+msgstr "Аутоматски снимак (%1$s) - %2$s"
+
+#. %s: error message.
+#: includes/services/class-automation-service.php:400
+msgid "Automated snapshot failed: %s"
+msgstr "Аутоматски снимак није успео: %s"
+
+#: templates/partials/tab-snapshots.php:168
+msgid "Automated snapshots run through WP-Cron. Choose one or more frequencies; scheduling depends on site traffic or a real server cron job."
+msgstr "Аутоматски снимци пролазе кроз WP-Cron. Изаберите једну или више фреквенција; заказивање зависи од саобраћаја на сајту или стварног серверског црон посла."
+
+#: includes/admin/class-admin-page.php:305
+msgid "Automatic"
+msgstr "Аутоматски"
+
+#: templates/partials/tab-snapshots.php:71
+msgid "Available Snapshots"
+msgstr "Доступни снимци"
+
+#: templates/partials/sidebar.php:15
+msgid "Before you reset"
+msgstr "Пре ресетовања"
+
+#: templates/partials/tab-help.php:201
+msgid "Beginner FAQ"
+msgstr "Честа питања за почетнике"
+
+#: includes/rest/class-collections-controller.php:151
+msgid "Bulk deleting collections failed"
+msgstr "Групно брисање колекција није успело"
+
+#: includes/rest/class-custom-reset-controller.php:154
+msgid "Bulk deleting custom resets failed"
+msgstr "Групно брисање прилагођених ресетовања није успело"
+
+#: templates/partials/tab-help.php:271
+msgid "Cache"
+msgstr "Кеш"
+
+#. %s: error message.
+#: includes/models/class-tools-runner.php:488
+msgid "Cache purge finished with a warning: %s"
+msgstr "Чишћење кеша је завршено са упозорењем: %s"
+
+#. %s: HTTP status code.
+#: includes/admin/class-admin-page.php:221
+msgid "Cancel"
+msgstr "Откажи"
+
+#: templates/partials/tab-help.php:60
+msgid "Check the result and restore if needed"
+msgstr "Проверите резултат и вратите снимак ако је потребно"
+
+#: templates/admin-page.php:78
+msgid "Choose a section"
+msgstr "Изаберите одељак"
+
+#: templates/partials/tab-help.php:175 templates/partials/tab-help.php:181 templates/partials/tab-help.php:188
+msgid "Choose it when:"
+msgstr "Изаберите када:"
+
+#: templates/partials/reset/custom-reset.php:128
+msgid "Choose what happens to each plugin after the reset. Mila WP Reset itself is always protected."
+msgstr "Изаберите шта ће се десити са сваким додатком након ресетовања. Сам Mila WP Reset је увек заштићен."
+
+#: templates/partials/reset/custom-reset.php:20
+msgid "Choose what happens to each theme after the reset:"
+msgstr "Изаберите шта ће се десити са сваком темом након ресетовања:"
+
+#: templates/partials/tab-help.php:46
+msgid "Choose what you want to do"
+msgstr "Изаберите шта желите да урадите"
+
+#: templates/partials/tab-tools.php:18
+msgid "Clean"
+msgstr "Очисти"
+
+#: includes/services/class-tools-catalog.php:80
+msgid "Clean 'wp-content' folder"
+msgstr "Очистите фасциклу „wп-цонтент“."
+
+#: templates/partials/tab-collections.php:111
+msgid "Clear form"
+msgstr "Очисти форму"
+
+#: includes/services/class-tools-catalog.php:381
+msgid "Clear local storage"
+msgstr "Обришите локално складиште"
+
+#: includes/services/class-tools-catalog.php:373
+msgid "Clears WordPress authentication cookies and logs you out of this browser."
+msgstr "Брише WordPress колачиће за аутентификацију и одјављује вас из овог прегледача."
+
+#: includes/services/class-tools-catalog.php:382
+msgid "Clears the HTML5 local storage of the current browser origin. This action runs entirely in your browser."
+msgstr "Брише ХТМЛ5 локално складиште тренутног порекла прегледача. Ова радња се у потпуности покреће у вашем претраживачу."
+
+#: includes/admin/class-admin-page.php:223 templates/admin-page.php:131
+msgid "Close"
+msgstr "Затвори"
+
+#: templates/partials/tab-collections.php:35
+msgid "Collection Builder"
+msgstr "Градитељ колекције"
+
+#: includes/admin/class-admin-page.php:271
+msgid "Collection deleted."
+msgstr "Колекција је обрисана."
+
+#: includes/admin/class-admin-page.php:270
+msgid "Collection finished."
+msgstr "Колекција је завршена."
+
+#: templates/partials/tab-collections.php:98
+msgid "Collection name"
+msgstr "Назив колекције"
+
+#: includes/services/class-collections-service.php:238 includes/services/class-collections-service.php:334
+msgid "Collection not found."
+msgstr "Колекција није пронађена."
+
+#: includes/admin/class-admin-page.php:268
+msgid "Collection saved."
+msgstr "Колекција је сачувана."
+
+#. 1: tool title, 2: error message.
+#: includes/services/class-collections-service.php:359
+msgid "Collection stopped at \"%1$s\": %2$s"
+msgstr "Колекција је заустављена на „%1$s“: %2$s"
+
+#: includes/admin/class-admin-page.php:295 includes/services/class-common-service.php:163 templates/admin-page.php:30 templates/admin-page.php:69
+#: templates/partials/reset/custom-reset.php:317 templates/partials/tab-help.php:130 templates/partials/tab-settings.php:120
+msgid "Collections"
+msgstr "Колекције"
+
+#: templates/partials/tab-settings.php:44
+msgid "Collections with one-click runs and automatic schedules"
+msgstr "Колекције са покретањем једним кликом и аутоматским распоредима"
+
+#: includes/services/class-tools-catalog.php:134
+msgid "Comments management tools"
+msgstr "Алати за управљање коментарима"
+
+#: templates/partials/tab-snapshots.php:139
+msgid "Compare to current"
+msgstr "Упореди са тренутним"
+
+#. 1: snapshot WordPress version, 2: current WordPress version.
+#: includes/admin/class-admin-page.php:254
+msgid "Comparing snapshot with the current database…"
+msgstr "Поређење снимка са тренутном базом података…"
+
+#. %s: reset type.
+#: includes/services/class-full-reset-service.php:456
+msgid "Completed a %s reset."
+msgstr "Завршено %s ресетовање."
+
+#: includes/services/class-common-service.php:106
+msgid "Configuration"
+msgstr "Конфигурација"
+
+#: includes/admin/class-admin-page.php:235
+msgid "Configuration name"
+msgstr "Назив конфигурације"
+
+#. %s: HTTP status code.
+#: includes/admin/class-admin-page.php:222
+msgid "Confirm"
+msgstr "Потврди"
+
+#: templates/partials/tab-help.php:146
+msgid "Control how the plugin behaves: show or hide help banners, remember the last opened tab, review recent activity and see how much plugin data is stored."
+msgstr "Контролишите како се додатак понаша: прикажите или сакријте банере помоћи, запамтите последњу отворену картицу, прегледајте недавне активности и погледајте колико података додатка је ускладиштено."
+
+#. %s: database table name.
+#: includes/models/class-snapshot-repository.php:279
+msgid "Could not copy rows for %s."
+msgstr "Није могуће копирати редове за %s."
+
+#. %s: database table name.
+#: includes/models/class-snapshot-repository.php:259
+msgid "Could not copy table schema for %s."
+msgstr "Није могуће копирати шему табеле за %s."
+
+#. %s: database table name.
+#: includes/models/class-full-reset-runner.php:364
+msgid "Could not create backup table for %s."
+msgstr "Није могуће направити табелу резервне копије за %s."
+
+#. %s: file name.
+#: includes/models/class-filesystem-helper.php:120 includes/models/class-filesystem-helper.php:188
+msgid "Could not delete file: %s"
+msgstr "Није могуће избрисати датотеку: %s"
+
+#: includes/services/class-full-reset-service.php:248
+msgid "Could not export the current administrator account."
+msgstr "Није могуће извести тренутни администраторски налог."
+
+#: includes/admin/class-admin-page.php:282
+msgid "Could not load system information."
+msgstr "Није могуће учитати системске информације."
+
+#. %s: directory path.
+#: includes/models/class-filesystem-helper.php:102
+msgid "Could not read directory: %s"
+msgstr "Није могуће прочитати директоријум: %s"
+
+#. %s: database table name.
+#: includes/models/class-snapshot-repository.php:592
+msgid "Could not read table %s."
+msgstr "Није могуће прочитати табелу %s."
+
+#: includes/models/class-tools-runner.php:374
+msgid "Could not read the mu-plugins directory."
+msgstr "Није могуће прочитати директоријум му-додатака."
+
+#. %s: database table name.
+#: includes/models/class-sql-dumper.php:71
+msgid "Could not read the schema of %s."
+msgstr "Није могуће прочитати шему %s."
+
+#: includes/models/class-tools-runner.php:332
+msgid "Could not read the wp-content directory."
+msgstr "Није могуће прочитати wп-цонтент директоријум."
+
+#. %s: directory name.
+#: includes/models/class-filesystem-helper.php:165
+msgid "Could not remove directory: %s"
+msgstr "Није могуће уклонити директоријум: %s"
+
+#. %s: database table name.
+#: includes/models/class-snapshot-repository.php:509
+msgid "Could not restore rows for %s."
+msgstr "Није могуће вратити редове за %s."
+
+#. %s: database table name.
+#: includes/models/class-snapshot-repository.php:491
+msgid "Could not restore table %s."
+msgstr "Није могуће вратити табелу %s."
+
+#. %s: error message.
+#: includes/services/class-automation-service.php:263
+msgid "Could not schedule automated snapshots: %s"
+msgstr "Није могуће заказати аутоматске снимке: %s"
+
+#. %s: collection name.
+#: includes/services/class-collections-service.php:218
+msgid "Created collection \"%s\"."
+msgstr "Направљена колекција \"%s\"."
+
+#. %s: snapshot name.
+#: includes/models/class-snapshot-repository.php:318
+msgid "Created snapshot \"%s\"."
+msgstr "Направљен снимак „%s“."
+
+#: includes/rest/class-collections-controller.php:115
+msgid "Creating collection failed"
+msgstr "Прављење колекције није успело"
+
+#: templates/partials/reset/full-reset.php:41 templates/partials/reset/site-reset.php:41
+msgid "Current administrator:"
+msgstr "Тренутни администратор:"
+
+#: includes/admin/class-admin-page.php:324
+msgid "Current only"
+msgstr "Само тренутно"
+
+#: includes/admin/class-admin-page.php:316
+msgid "Current rows"
+msgstr "Тренутни редови"
+
+#: templates/partials/reset/custom-reset.php:26 templates/partials/tab-help.php:90 templates/partials/tab-help.php:186
+msgid "Custom Reset"
+msgstr "Прилагођени ресет"
+
+#: templates/partials/reset/custom-reset.php:32
+msgid "Custom Reset gives you full control over what happens after the database reset. Keep entire areas exactly as they are, or choose an action for each theme, plugin, user and site setting."
+msgstr "Прилагођено ресетовање вам даје потпуну контролу над оним што се дешава након ресетовања базе података. Нека читаве области буду тачно онакве какве јесу или изаберите радњу за сваку тему, додатак, подешавање корисника и сајта."
+
+#: templates/partials/reset/site-reset.php:33
+msgid "Custom database tables (tables using the WordPress table prefix)"
+msgstr "Прилагођене табеле базе података (табеле које користе WordPress префикс табела)"
+
+#: includes/admin/class-admin-page.php:240
+msgid "Custom reset deleted."
+msgstr "Прилагођени ресет је обрисан."
+
+#: includes/services/class-custom-reset-service.php:166 includes/services/class-custom-reset-service.php:234
+msgid "Custom reset not found."
+msgstr "Прилагођено ресетовање није пронађено."
+
+#: includes/admin/class-admin-page.php:239
+msgid "Custom reset saved."
+msgstr "Прилагођени ресет је сачуван."
+
+#: includes/admin/class-admin-page.php:294 templates/admin-page.php:65 templates/partials/reset/custom-reset.php:313
+msgid "Custom resets"
+msgstr "Прилагођени ресетови"
+
+#: templates/partials/tab-help.php:291
+msgid "Custom table"
+msgstr "Прилагођена табела"
+
+#: includes/services/class-tools-catalog.php:400
+msgid "Custom tables management tools"
+msgstr "Прилагођени алати за управљање табелама"
+
+#: includes/services/class-collections-service.php:89
+msgid "Daily"
+msgstr "Дневно"
+
+#: includes/admin/class-admin-page.php:321
+msgid "Data changed"
+msgstr "Подаци промењени"
+
+#: includes/admin/class-admin-page.php:322
+msgid "Data identical"
+msgstr "Подаци идентични"
+
+#: templates/partials/reset/site-reset.php:20 templates/partials/tab-collections.php:67 templates/partials/tab-help.php:255 templates/partials/tab-tools.php:82
+msgid "Database"
+msgstr "База података"
+
+#: templates/partials/reset/full-reset.php:20
+msgid "Database + files"
+msgstr "База података + датотеке"
+
+#: includes/services/class-common-service.php:63
+msgid "Database server"
+msgstr "Сервер базе података"
+
+#: templates/partials/tab-settings.php:42
+msgid "Database snapshots: create, restore, download, compare and schedule"
+msgstr "Снимци базе података: креирајте, вратите, преузмите, упоредите и закажите"
+
+#: templates/partials/reset/full-reset.php:44 templates/partials/reset/site-reset.php:45
+msgid "Database tables that do not use the WordPress table prefix"
+msgstr "Табеле базе података које не користе WordPress префикс табела"
+
+#: templates/partials/tab-snapshots.php:274
+msgid "Day of the week (at midnight)"
+msgstr "Дан у недељи (у поноћ)"
+
+#: templates/partials/reset/custom-reset.php:53 templates/partials/reset/custom-reset.php:135
+msgid "Deactivate"
+msgstr "Деактивирај"
+
+#. %s: theme name.
+#. %s: plugin name.
+#: templates/partials/reset/custom-reset.php:95 templates/partials/reset/custom-reset.php:180
+msgid "Deactivate %s"
+msgstr "Деактивирај %s"
+
+#: includes/services/class-tools-catalog.php:73
+msgid "Deactivates and deletes every installed plugin except Mila WP Reset, which stays installed and active."
+msgstr "Деактивира и брише сваки инсталирани додатак осим Mila WP Reset, који остаје инсталиран и активан."
+
+#: includes/admin/class-admin-page.php:225 templates/partials/reset/custom-reset.php:54 templates/partials/reset/custom-reset.php:136 templates/partials/reset/saved-resets.php:56
+#: templates/partials/tab-collections.php:165 templates/partials/tab-snapshots.php:151 templates/partials/tab-tools.php:19
+msgid "Delete"
+msgstr "Обриши"
+
+#. %s: theme name.
+#. %s: plugin name.
+#: templates/partials/reset/custom-reset.php:107 templates/partials/reset/custom-reset.php:192
+msgid "Delete %s"
+msgstr "Избриши %s"
+
+#: includes/services/class-tools-catalog.php:109
+msgid "Delete '.htaccess' file"
+msgstr "Избришите датотеку „.хтаццесс“."
+
+#: includes/services/class-tools-catalog.php:97
+msgid "Delete MU plugins"
+msgstr "Избриши MU додатке"
+
+#: includes/services/class-tools-catalog.php:180
+msgid "Delete all comments"
+msgstr "Обриши све коментаре"
+
+#: includes/services/class-tools-catalog.php:72
+msgid "Delete all plugins"
+msgstr "Избришите све додатке"
+
+#: includes/services/class-tools-catalog.php:63
+msgid "Delete all themes"
+msgstr "Избришите све теме"
+
+#: includes/services/class-tools-catalog.php:354
+msgid "Delete all users"
+msgstr "Избришите све кориснике"
+
+#: includes/services/class-tools-catalog.php:256 includes/services/class-tools-catalog.php:302
+msgid "Delete auto-drafts"
+msgstr "Избришите аутоматске нацрте"
+
+#: includes/services/class-tools-catalog.php:324
+msgid "Delete categories"
+msgstr "Избришите категорије"
+
+#: includes/admin/class-admin-page.php:276
+msgid "Delete collection"
+msgstr "Избриши колекцију"
+
+#: includes/services/class-tools-catalog.php:372
+msgid "Delete cookies"
+msgstr "Избришите колачиће"
+
+#: includes/admin/class-admin-page.php:241
+msgid "Delete custom reset"
+msgstr "Избришите прилагођено ресетовање"
+
+#: includes/services/class-tools-catalog.php:248 includes/services/class-tools-catalog.php:294
+msgid "Delete drafts"
+msgstr "Избришите нацрте"
+
+#: includes/services/class-tools-catalog.php:117
+msgid "Delete drop-in plugins"
+msgstr "Избришите додатке"
+
+#: includes/services/class-tools-catalog.php:240
+msgid "Delete media"
+msgstr "Избришите медије"
+
+#: includes/services/class-tools-catalog.php:202
+msgid "Delete navigation menus"
+msgstr "Избришите меније за навигацију"
+
+#: includes/services/class-tools-catalog.php:278
+msgid "Delete pages"
+msgstr "Избришите странице"
+
+#: includes/services/class-tools-catalog.php:140
+msgid "Delete pending comments"
+msgstr "Избришите коментаре на чекању"
+
+#: includes/services/class-tools-catalog.php:164
+msgid "Delete pingbacks"
+msgstr "Избришите пингбацкове"
+
+#: includes/services/class-tools-catalog.php:232
+msgid "Delete posts"
+msgstr "Обриши постове"
+
+#: includes/services/class-tools-catalog.php:286
+msgid "Delete revisions"
+msgstr "Избришите ревизије"
+
+#: templates/partials/reset/saved-resets.php:27 templates/partials/tab-collections.php:131 templates/partials/tab-snapshots.php:79
+msgid "Delete selected"
+msgstr "Избриши изабрано"
+
+#: includes/admin/class-admin-page.php:258
+msgid "Delete selected items"
+msgstr "Избришите изабране ставке"
+
+#: includes/services/class-tools-catalog.php:391
+msgid "Delete session data"
+msgstr "Избришите податке о сесији"
+
+#. 1: snapshot WordPress version, 2: current WordPress version.
+#: includes/admin/class-admin-page.php:252
+msgid "Delete snapshot"
+msgstr "Избриши снимак"
+
+#: includes/services/class-tools-catalog.php:148
+msgid "Delete spam comments"
+msgstr "Избришите нежељене коментаре"
+
+#: includes/services/class-tools-catalog.php:332
+msgid "Delete tags"
+msgstr "Обриши ознаке"
+
+#: includes/admin/class-admin-page.php:259
+msgid "Delete the selected items? This cannot be undone."
+msgstr "Желите ли да избришете изабране ставке? Ово се не може поништити."
+
+#: includes/admin/class-admin-page.php:277
+msgid "Delete this collection? Its schedule will be removed too. This cannot be undone."
+msgstr "Желите ли да избришете ову колекцију? Његов распоред ће такође бити уклоњен. Ово се не може поништити."
+
+#: includes/admin/class-admin-page.php:242
+msgid "Delete this saved custom reset? This cannot be undone."
+msgstr "Желите ли да избришете ово сачувано прилагођено ресетовање? Ово се не може поништити."
+
+#. 1: snapshot WordPress version, 2: current WordPress version.
+#: includes/admin/class-admin-page.php:253
+msgid "Delete this snapshot and its copied tables? This cannot be undone."
+msgstr "Желите ли да избришете овај снимак и његове копиране табеле? Ово се не може поништити."
+
+#: includes/services/class-tools-catalog.php:172
+msgid "Delete trackbacks"
+msgstr "Избришите трацкбацкс"
+
+#: includes/services/class-tools-catalog.php:218
+msgid "Delete transients"
+msgstr "Избришите прелазне појаве"
+
+#: includes/services/class-tools-catalog.php:156
+msgid "Delete trashed comments"
+msgstr "Избришите коментаре у отпаду"
+
+#: includes/services/class-tools-catalog.php:210
+msgid "Delete widgets"
+msgstr "Избришите виџете"
+
+#. %s: collection name.
+#: includes/services/class-collections-service.php:254
+msgid "Deleted collection \"%s\"."
+msgstr "Избрисана колекција „%s“."
+
+#. %s: custom reset name.
+#: includes/services/class-custom-reset-service.php:181
+msgid "Deleted custom reset \"%s\"."
+msgstr "Избрисано прилагођено ресетовање „%s“."
+
+#. %s: snapshot name.
+#: includes/models/class-snapshot-repository.php:381
+msgid "Deleted snapshot \"%s\"."
+msgstr "Избрисан снимак „%s“."
+
+#: includes/services/class-tools-catalog.php:303
+msgid "Deletes all auto-draft pages created by the editor."
+msgstr "Брише све странице са аутоматским нацртима које је креирао уредник."
+
+#: includes/services/class-tools-catalog.php:257
+msgid "Deletes all auto-draft posts created by the editor."
+msgstr "Брише све поруке са аутоматским нацртима које је креирао уредник."
+
+#: includes/services/class-tools-catalog.php:325
+msgid "Deletes all categories except the default category. Posts are kept and moved to the default category."
+msgstr "Брише све категорије осим подразумеване категорије. Објаве се чувају и премештају у подразумевану категорију."
+
+#: includes/services/class-tools-catalog.php:149
+msgid "Deletes all comments marked as spam."
+msgstr "Брише све коментаре означене као нежељене."
+
+#: includes/services/class-tools-catalog.php:494
+msgid "Deletes all installed themes."
+msgstr "Брише све инсталиране теме."
+
+#: includes/services/class-tools-catalog.php:241
+msgid "Deletes all media library items from the database together with their files in the uploads folder."
+msgstr "Брише све ставке медијске библиотеке из базе података заједно са њиховим датотекама у фасцикли за отпремање."
+
+#: includes/services/class-tools-catalog.php:279
+msgid "Deletes all pages in every status: published, draft, pending, private, scheduled and trashed."
+msgstr "Брише све странице у сваком статусу: објављене, недовршене, на чекању, приватне, заказане и одбачене."
+
+#: includes/services/class-tools-catalog.php:295
+msgid "Deletes all pages that have the draft status."
+msgstr "Брише све странице које имају статус радне верзије."
+
+#: includes/services/class-tools-catalog.php:165
+msgid "Deletes all pingbacks. Pingbacks notify other sites when you link to their articles."
+msgstr "Брише све пингбацкове. Пингбацкс обавештавају друге сајтове када поставите линк до њихових чланака."
+
+#: includes/services/class-tools-catalog.php:233
+msgid "Deletes all posts in every status: published, draft, pending, private, scheduled and trashed."
+msgstr "Брише све постове у сваком статусу: објављени, нацрти, на чекању, приватни, заказани и одбачени."
+
+#: includes/services/class-tools-catalog.php:249
+msgid "Deletes all posts that have the draft status."
+msgstr "Брише све постове који имају статус радне верзије."
+
+#: includes/services/class-tools-catalog.php:219
+msgid "Deletes all regular and network transients stored in the options table."
+msgstr "Брише све уобичајене и мрежне транзијенте сачуване у табели опција."
+
+#: includes/services/class-tools-catalog.php:333
+msgid "Deletes all tags and removes them from posts. Posts themselves are kept."
+msgstr "Брише све ознаке и уклања их из постова. Сами постови се чувају."
+
+#. 1: active theme name, 2: parent theme name.
+#: includes/services/class-tools-catalog.php:502
+msgid "Deletes all themes except the active theme %1$s and its parent theme %2$s."
+msgstr "Брише све теме осим активне теме %1$s и њене надређене теме %2$s."
+
+#. %s: active theme name.
+#: includes/services/class-tools-catalog.php:511
+msgid "Deletes all themes except the active theme %s. Collections always keep the active theme."
+msgstr "Брише све теме осим активне теме %s. Колекције увек држе активну тему."
+
+#. %s: active theme name.
+#: includes/services/class-tools-catalog.php:518
+msgid "Deletes all themes except the active theme %s. Uncheck \"Keep active theme\" to delete it as well."
+msgstr "Брише све теме осим активне теме %s. Опозовите избор „Задржи активну тему“ да бисте је такође избрисали."
+
+#: includes/services/class-tools-catalog.php:173
+msgid "Deletes all trackbacks. Trackbacks work similarly to pingbacks but use a different notification mechanism."
+msgstr "Брише све трагове. Трацкбацкс функционишу слично као и пингбацкс, али користе другачији механизам обавештења."
+
+#. %s: current administrator email wrapped in code tags.
+#: includes/services/class-tools-catalog.php:357
+msgid "Deletes all users except Administrator accounts and the current administrator %s. Content owned by deleted users is reassigned to the current administrator."
+msgstr "Бри?е све кориснике осим администраторских налога и тренутног администратора %s. Садр?ај у власни?тву избрисаних корисника се поново додељује тренутном администратору."
+
+#: includes/services/class-tools-catalog.php:141
+msgid "Deletes comments that are waiting for moderation."
+msgstr "Брише коментаре који чекају на модерирање."
+
+#: includes/services/class-tools-catalog.php:118
+msgid "Deletes drop-in files from wp-content such as advanced-cache.php, db.php, object-cache.php or maintenance.php. Drop-ins replace WordPress functionality and cannot be managed from the Plugins screen."
+msgstr "Брише дроп-ин датотеке са wп-цонтент као што су адванцед-цацхе.пхп, дб.пхп, објецт-цацхе.пхп или маинтенанце.пхп. Додаци замењују WordPress функционалност и њима се не може управљати са екрана додатака."
+
+#: includes/services/class-tools-catalog.php:181
+msgid "Deletes every comment regardless of status, including related comment meta."
+msgstr "Брише сваки коментар без обзира на статус, укључујући сродну мета коментару."
+
+#. %s: uploads directory path wrapped in code tags.
+#: includes/services/class-tools-catalog.php:54
+msgid "Deletes every file and folder inside %s (images, videos, documents, subfolders…) together with attachment records. The uploads folder itself stays in place."
+msgstr "Брише сваку датотеку и фасциклу унутар %s (слике, видео записи, документи, подфолдери…) заједно са записима прилога. Сам фолдер за отпремање остаје на свом месту."
+
+#. %s: mu-plugins directory path wrapped in code tags.
+#: includes/services/class-tools-catalog.php:100
+msgid "Deletes every must-use plugin inside %s. Must-use plugins cannot be deactivated from the dashboard, so removing their files is the only way to disable them."
+msgstr "Брише сваки додатак који се мора користити унутар %s. Додаци који се морају користити не могу се деактивирати са контролне табле, тако да је уклањање њихових датотека једини начин да их онемогућите."
+
+#: includes/services/class-tools-catalog.php:203
+msgid "Deletes every navigation menu and its menu items."
+msgstr "Брише сваки навигациони мени и његове ставке менија."
+
+#: includes/services/class-tools-catalog.php:287
+msgid "Deletes every stored revision of posts and pages."
+msgstr "Брише сваку сачувану ревизију постова и страница."
+
+#. 1: wp-content directory path wrapped in code tags, 2: index.php, 3-6: preserved folder names.
+#: includes/services/class-tools-catalog.php:83
+msgid "Deletes files and folders inside %1$s except %2$s and the %3$s, %4$s, %5$s and %6$s folders."
+msgstr "Брише датотеке и фасцикле унутар %1$s осим %2$s и %3$s, %4$s, %5$s и %6$s фолдера."
+
+#: includes/services/class-tools-catalog.php:110
+msgid "Deletes the .htaccess file from the WordPress root. This Apache configuration file is used for permalinks, redirects and caching rules; WordPress can regenerate the default rules afterwards."
+msgstr "Брише датотеку .хтаццесс из корена WordPress. Ова Апацхе конфигурациона датотека се користи за сталне везе, преусмеравања и правила кеширања; WordPress може накнадно да регенерише подразумевана правила."
+
+#: includes/rest/class-collections-controller.php:133
+msgid "Deleting collection failed"
+msgstr "Брисање колекције није успело"
+
+#: includes/rest/class-custom-reset-controller.php:136
+msgid "Deleting custom reset failed"
+msgstr "Брисање прилагођеног ресетовања није успело"
+
+#: includes/services/class-tools-catalog.php:392
+msgid "Destroys the active PHP session, removing server-side session data."
+msgstr "Уништава активну PHP сесију, уклањајући податке о сесији на страни сервера."
+
+#: includes/admin/class-admin-page.php:311
+msgid "Different tables"
+msgstr "Различите табеле"
+
+#: includes/services/class-common-service.php:110 includes/services/class-common-service.php:114 includes/services/class-common-service.php:118
+msgid "Disabled"
+msgstr "Онемогућено"
+
+#: templates/partials/tab-collections.php:27 templates/partials/tab-reset.php:20 templates/partials/tab-snapshots.php:43 templates/partials/tab-tools.php:37
+msgid "Dismiss hint"
+msgstr "Одбаци наговештај"
+
+#: templates/partials/tab-settings.php:54
+msgid "Displays a short explanatory banner at the top of each tab. You can also dismiss individual banners."
+msgstr "Приказује кратак банер са објашњењима на врху сваке картице. Такође можете одбацити појединачне банере."
+
+#: templates/partials/tab-help.php:235
+msgid "Does it work on WordPress multisite?"
+msgstr "Да ли ради на WordPress мултисајту?"
+
+#: templates/partials/tab-snapshots.php:147
+msgid "Download"
+msgstr "Преузми"
+
+#: includes/services/class-tools-catalog.php:414
+msgid "Drop custom tables"
+msgstr "Обришите прилагођене табеле"
+
+#: templates/partials/tab-help.php:287
+msgid "Drop-in"
+msgstr "Дроп-ин"
+
+#: includes/services/class-tools-catalog.php:415
+msgid "Drops custom tables created by themes or plugins. Only tables with the WordPress table prefix that are not WordPress core tables are affected."
+msgstr "Брише прилагођене табеле креиране темама или додацима. То утиче само на табеле са WordPress префиксом табеле које нису WordPress основне табеле."
+
+#: templates/partials/tab-help.php:224
+msgid "Each countable tool shows how many items it found. If the number is 0 there is nothing to clean, so the button is hidden and “Nothing to clean” is shown instead. Ticking or unticking “Keep active theme” recalculates the themes count."
+msgstr "Сваки бројиви алат показује колико је ствари пронашао. Ако је број 0, нема шта да се чисти, тако да је дугме скривено и уместо њега се приказује “Ништа за чишћење”. Означавање или поништавање квачице “Задржи активну тему” поново израчунава број тема."
+
+#: templates/partials/tab-help.php:119
+msgid "Each tool shows a count of the items it will affect before you run it."
+msgstr "Сваки алат приказује број ставки на које ће утицати пре него што га покренете."
+
+#: includes/services/class-tools-catalog.php:51
+msgid "Empty 'uploads' folder"
+msgstr "Испразните директоријум 'отпремања'"
+
+#: includes/services/class-tools-catalog.php:406
+msgid "Empty custom tables"
+msgstr "Испразните прилагођене табеле"
+
+#: includes/services/class-tools-catalog.php:264 includes/services/class-tools-catalog.php:310
+msgid "Empty trash"
+msgstr "Испразните отпад"
+
+#: templates/partials/tab-snapshots.php:173
+msgid "Enable automated snapshots"
+msgstr "Омогућите аутоматизоване снимке"
+
+#: includes/services/class-common-service.php:110 includes/services/class-common-service.php:114 includes/services/class-common-service.php:118
+msgid "Enabled"
+msgstr "Омогућено"
+
+#: includes/admin/class-admin-page.php:272
+msgid "Enter a collection name."
+msgstr "Унесите назив колекције."
+
+#: templates/partials/tab-settings.php:19
+msgid "Error"
+msgstr "Грешка"
+
+#: templates/partials/tab-snapshots.php:270
+msgid "Every"
+msgstr "Сваки"
+
+#: templates/partials/tab-snapshots.php:215
+msgid "Every day"
+msgstr "Сваки дан"
+
+#: templates/partials/tab-help.php:54
+msgid "Every destructive action asks you to confirm. Site, Full and Custom resets also require you to type the word RESET in the confirmation field before the Reset button works."
+msgstr "Свака деструктивна акција тражи од вас да потврдите. Ресет сајта, потпуна и прилагођена подешавања такође захтевају да унесете реч RESET у поље за потврду пре него што дугме Ресетовање проради."
+
+#: templates/partials/tab-snapshots.php:183
+msgid "Every hour"
+msgstr "Сваки сат"
+
+#: templates/partials/tab-snapshots.php:291
+msgid "Every month"
+msgstr "Сваки месец"
+
+#: templates/partials/tab-snapshots.php:261
+msgid "Every week"
+msgstr "Сваке недеље"
+
+#: includes/admin/class-admin-page.php:325
+msgid "Everything matches."
+msgstr "Све се поклапа."
+
+#: templates/partials/tab-snapshots.php:76
+msgid "Expand a snapshot to see its tables and available actions."
+msgstr "Проширите снимак да бисте видели његове табеле и доступне радње."
+
+#: includes/services/class-tools-catalog.php:45
+msgid "File management tools"
+msgstr "Алати за управљање датотекама"
+
+#: templates/partials/tab-collections.php:66 templates/partials/tab-tools.php:78
+msgid "Files"
+msgstr "Датотеке"
+
+#: templates/partials/reset/site-reset.php:43
+msgid "Files, uploads, themes, plugins and must-use plugins"
+msgstr "Датотеке, отпремања, теме, додаци и додаци који се морају користити"
+
+#: includes/services/class-common-service.php:131
+msgid "Filesystem permissions"
+msgstr "Дозволе датотека"
+
+#: templates/partials/reset/custom-reset.php:27
+msgid "Fine control"
+msgstr "Фина контрола"
+
+#. %s: comma separated list of supported cache plugins.
+#: includes/services/class-tools-catalog.php:551
+msgid "Flushes the WordPress object cache and purges caches from supported caching plugins: %s."
+msgstr "Чисти кеш WordPress објеката и чисти кеш из подржаних додатака за кеширање: %s."
+
+#: templates/partials/tab-snapshots.php:23
+msgid "Friday"
+msgstr "петак"
+
+#: templates/partials/tab-snapshots.php:200
+msgid "From"
+msgstr "Од"
+
+#: templates/partials/reset/full-reset.php:19 templates/partials/tab-help.php:89 templates/partials/tab-help.php:178
+msgid "Full Reset"
+msgstr "Комплетан ресет"
+
+#. 1: cleanup task, 2: error message.
+#: includes/services/class-full-reset-service.php:514
+msgid "Full Reset cleanup warning (%1$s): %2$s"
+msgstr "Упозорење о потпуном ресетовању чишћења (%1$s): %2$s"
+
+#. %s: error message.
+#: includes/services/class-full-reset-service.php:531
+msgid "Full Reset cleanup warning (htaccess-files): %s"
+msgstr "Упозорење о потпуном ресетовању чишћења (хтаццесс-фајлови): %s"
+
+#: templates/partials/reset/full-reset.php:25
+msgid "Full Reset wipes all database data and site files, giving you a clean WordPress installation. Everything is removed except the items listed below."
+msgstr "Потпуно ресетовање брише све податке базе података и датотеке сајта, дајући вам чисту WordPress инсталацију. Све је уклоњено осим доле наведених ставки."
+
+#: includes/rest/class-full-reset-controller.php:59
+msgid "Full reset failed"
+msgstr "Потпуно ресетовање није успело"
+
+#: templates/partials/tab-snapshots.php:55
+msgid "Give the snapshot a meaningful name, such as the change you are about to make. You can restore, download or compare it at any time."
+msgstr "Дајте снимку смислено име, као што је промена коју ћете да извршите. Можете га вратити, преузети или упоредити у било ком тренутку."
+
+#: templates/partials/tab-help.php:137
+msgid "Go to Collections"
+msgstr "Иди на колекције"
+
+#: templates/partials/tab-help.php:93
+msgid "Go to Reset"
+msgstr "Иди на Ресет"
+
+#: templates/partials/tab-help.php:148
+msgid "Go to Settings"
+msgstr "Иди на подешавања"
+
+#: templates/partials/tab-help.php:108
+msgid "Go to Snapshots"
+msgstr "Иди на снимке"
+
+#: templates/partials/tab-help.php:123
+msgid "Go to Tools"
+msgstr "Иди на алате"
+
+#: templates/admin-page.php:38 templates/partials/tab-help.php:155
+msgid "Help"
+msgstr "Помоћ"
+
+#: includes/services/class-common-service.php:125
+msgid "Home URL"
+msgstr "УРЛ почетне странице"
+
+#: templates/partials/tab-help.php:215
+msgid "How do I undo a reset or a tool?"
+msgstr "Како да поништим ресет или алат?"
+
+#: templates/partials/tab-help.php:306
+msgid "I have a recent full backup of both the database and the site files."
+msgstr "Имам недавну потпуну резервну копију и базе података и датотека сајта."
+
+#: templates/partials/tab-help.php:310
+msgid "I know that Full Reset removes all themes and other plugins from the site."
+msgstr "Знам да комплетан ресет уклања све теме и све друге додатке са сајта."
+
+#: templates/partials/tab-help.php:308
+msgid "I tested the action on a staging copy first, or I am sure I can restore the site."
+msgstr "Прво сам тестирао акцију на инсценираној копији или сам сигуран да могу да вратим сајт."
+
+#: templates/partials/tab-help.php:307
+msgid "I took a snapshot and downloaded the SQL file if I may need it later."
+msgstr "Направио сам снимак и преузео SQL датотеку ако ми затреба касније."
+
+#: templates/partials/tab-help.php:309
+msgid "I understand the difference between Site Reset, Full Reset and Custom Reset."
+msgstr "Разумем разлику између ресета сајта, комплетног ресета и прилагођеног ресета."
+
+#: includes/admin/class-admin-page.php:310
+msgid "Identical tables"
+msgstr "Идентичне табеле"
+
+#: templates/partials/tab-help.php:311
+msgid "If I plan to use Full Reset, I have copies of any theme or plugin I will need again."
+msgstr "Ако планирам да користим комплетан ресет, имам копије сваке теме и додатка који ће ми поново требати."
+
+#: templates/partials/tab-settings.php:16
+msgid "Info"
+msgstr "Информације"
+
+#: templates/partials/sidebar.php:65
+msgid "Inspect server, WordPress, permissions and plugin details - useful when reporting an issue or checking whether files are writable."
+msgstr "Прегледајте сервер, WordPress, дозволе и детаље додатка - корисни када пријавите проблем или проверите да ли се у датотеке може писати."
+
+#: includes/services/class-collections-service.php:197
+msgid "Invalid collection schedule."
+msgstr "Неважећи распоред прикупљања."
+
+#: templates/partials/tab-help.php:231
+msgid "Is it safe to use this plugin on a live website?"
+msgstr "Да ли је безбедно користити овај додатак на живом сајту?"
+
+#: templates/partials/tab-help.php:208
+msgid "It depends on the action. Site Reset keeps uploads, themes and plugins - it only rebuilds the database. Full Reset deletes uploaded files, themes and all plugins except Mila WP Reset. Custom Reset lets you choose what happens to each theme and plugin. Tools change only what their description says, so read the description before clicking."
+msgstr "Зависи од акције. Ресет сајта задржава отпремљене датотеке, теме и додатке и само обнавља базу података. Комплетан ресет брише отпремљене датотеке, све теме и све додатке осим Mila WP Reset. Прилагођени ресет вам омогућава да изаберете шта се дешава са сваком темом и додатком. Алати мењају само оно што пише у њиховом опису, зато пре клика прочитајте опис."
+
+#: templates/partials/reset/custom-reset.php:224
+msgid "Keep"
+msgstr "Задржи"
+
+#. %s: user email.
+#: templates/partials/reset/custom-reset.php:252
+msgid "Keep %s"
+msgstr "Задржи %s"
+
+#: includes/admin/class-admin-page.php:291 templates/partials/reset/custom-reset.php:301
+msgid "Keep Mila WP Reset data"
+msgstr "Задржи податке Mila WP Reset"
+
+#: templates/partials/tab-tools.php:91
+msgid "Keep active theme"
+msgstr "Задржи активну тему"
+
+#: includes/admin/class-admin-page.php:287 templates/partials/reset/custom-reset.php:209
+msgid "Keep all users as they are"
+msgstr "Задржи све кориснике какви јесу"
+
+#: templates/partials/reset/custom-reset.php:270
+msgid "Keep current site info"
+msgstr "Задржи тренутне податке сајта"
+
+#: includes/admin/class-admin-page.php:285 templates/partials/reset/custom-reset.php:123
+msgid "Keep plugins as they are"
+msgstr "Задржи додатке какви јесу"
+
+#: includes/admin/class-admin-page.php:289
+msgid "Keep site info as it is"
+msgstr "Задржите информације о сајту какве јесу"
+
+#: includes/admin/class-admin-page.php:283 templates/partials/reset/custom-reset.php:41
+msgid "Keep themes as they are"
+msgstr "Задржи теме какве јесу"
+
+#: templates/partials/reset/full-reset.php:39 templates/partials/reset/site-reset.php:39
+msgid "Kept"
+msgstr "Задржано"
+
+#: templates/partials/tab-collections.php:137
+msgid "Loading collections…"
+msgstr "Учитавање колекција…"
+
+#: templates/partials/reset/saved-resets.php:33
+msgid "Loading saved custom resets…"
+msgstr "Учитавање сачуваних прилагођених ресетова…"
+
+#: templates/partials/tab-snapshots.php:91
+msgid "Loading snapshots…"
+msgstr "Учитавање снимака…"
+
+#: includes/admin/class-admin-page.php:280
+msgid "Loading system information…"
+msgstr "Учитавање системских информација…"
+
+#: includes/services/class-tools-catalog.php:366
+msgid "Local data management tools"
+msgstr "Локални алати за управљање подацима"
+
+#: templates/partials/tab-help.php:283
+msgid "MU plugin"
+msgstr "MU додатак"
+
+#: templates/partials/reset/full-reset.php:35
+msgid "MU plugins, drop-ins, extra wp-content files and the .htaccess file"
+msgstr "MU додаци, додаци, додатне датотеке wп-цонтент и датотека .хтаццесс."
+
+#: templates/partials/sidebar.php:18
+msgid "Make sure you have a full backup of files and database."
+msgstr "Уверите се да имате потпуну резервну копију датотека и базе података."
+
+#: templates/partials/sidebar.php:42
+msgid "Manage plugins"
+msgstr "Управљај додацима"
+
+#: templates/partials/sidebar.php:47
+msgid "Manage themes"
+msgstr "Управљај темама"
+
+#: includes/admin/class-admin-page.php:306
+msgid "Manual"
+msgstr "Ручно"
+
+#: includes/services/class-common-service.php:71
+msgid "Max execution time"
+msgstr "Максимално време извршавања"
+
+#: includes/services/class-common-service.php:75
+msgid "Memory limit"
+msgstr "Ограничење меморије"
+
+#: includes/admin/class-admin-menu.php:42 includes/admin/class-admin-menu.php:43
+msgid "Mila Reset"
+msgstr "Мила Ресет"
+
+#: includes/services/class-common-service.php:148 templates/admin-page.php:49
+msgid "Mila WP Reset"
+msgstr "Mila WP Reset"
+
+#: templates/partials/tab-settings.php:25
+msgid "Mila WP Reset Settings"
+msgstr "Mila WP Reset подешавања"
+
+#: includes/admin/class-admin-page.php:292
+msgid "Mila WP Reset data to keep:"
+msgstr "Mila WP Reset података за чување:"
+
+#: templates/partials/reset/site-reset.php:35
+msgid "Mila WP Reset data: snapshots and plugin options"
+msgstr "Mila WP Reset подаци: снимци и опције додатака"
+
+#: templates/partials/reset/full-reset.php:43
+msgid "Mila WP Reset plugin files, activation and stored data"
+msgstr "Mila WP Reset датотеке додатака, активација и сачувани подаци"
+
+#: templates/admin-page.php:88
+msgid "Mila WP Reset sections"
+msgstr "Mila WP Reset секције"
+
+#: templates/partials/tab-settings.php:108
+msgid "Mila WP Reset stores its data in prefixed WordPress options and keeps each snapshot in separate database tables. Removing the plugin through the Plugins screen deletes all of this plugin data, including snapshot tables."
+msgstr "Mila WP Reset чува своје податке у опцијама са префиксом WordPress и чува сваки снимак у засебним табелама базе података. Уклањањем додатка преко екрана Додаци брише се сви подаци овог додатка, укључујући табеле снимака."
+
+#: includes/services/class-full-reset-service.php:213
+msgid "Mila WP Reset supports single-site installations only."
+msgstr "Mila WP Reset подржава само инсталације са једним сајтом."
+
+#. %s: plugin version.
+#: templates/partials/tab-settings.php:35
+msgid "Mila WP Reset v%s - a clean, self-contained toolkit for resetting, snapshotting and maintaining WordPress."
+msgstr "Mila WP Reset в%s - чист, самосталан комплет алата за ресетовање, снимање и одржавање WordPress."
+
+#: templates/partials/tab-snapshots.php:19
+msgid "Monday"
+msgstr "понедељак"
+
+#: includes/services/class-collections-service.php:91
+msgid "Monthly"
+msgstr "Месечно"
+
+#: includes/admin/class-admin-page.php:61
+msgid "More than 20 users were found, so only administrators are listed."
+msgstr "Пронађено је више од 20 корисника, па су наведени само администратори."
+
+#. %s: HTTP status code.
+#: includes/admin/class-admin-page.php:217
+msgid "Network request failed. Check your connection and try again."
+msgstr "Мрежни захтев није успео. Проверите своју везу и покушајте поново."
+
+#: templates/partials/tab-help.php:19
+msgid "New to Mila WP Reset? Start here"
+msgstr "Први пут користите Mila WP Reset? Почните овде"
+
+#: includes/services/class-common-service.php:135 includes/services/class-common-service.php:139 includes/services/class-common-service.php:143
+msgid "No"
+msgstr "Не"
+
+#: templates/partials/tab-settings.php:83
+msgid "No activity recorded yet. Snapshots, resets, tools and schedule changes will appear here."
+msgstr "Још увек није забележена ниједна активност. Овде ће се појавити снимци, ресетовања, алати и промене распореда."
+
+#: templates/partials/tab-collections.php:140
+msgid "No collections found. Build your first collection above."
+msgstr "Није пронађена ниједна колекција. Направите своју прву колекцију изнад."
+
+#: includes/services/class-collections-service.php:272
+msgid "No collections selected."
+msgstr "Није изабрана ниједна колекција."
+
+#: includes/models/class-snapshot-repository.php:234
+msgid "No database tables were found for the WordPress prefix."
+msgstr "Нису пронађене табеле базе података за префикс WordPress."
+
+#: includes/admin/class-admin-page.php:315
+msgid "No differences found."
+msgstr "Нису пронађене разлике."
+
+#: includes/admin/class-admin-page.php:314
+msgid "No identical tables."
+msgstr "Нема идентичних табела."
+
+#: includes/models/class-tools-runner.php:965 includes/services/class-full-reset-service.php:234
+msgid "No logged-in administrator found."
+msgstr "Није пронађен ниједан пријављен администратор."
+
+#: includes/services/class-collections-service.php:290
+msgid "No matching collections were found."
+msgstr "Нису пронађене одговарајуће колекције."
+
+#: includes/services/class-custom-reset-service.php:217
+msgid "No matching custom resets were found."
+msgstr "Нису пронађена одговарајућа прилагођена ресетовања."
+
+#: includes/services/class-snapshot-service.php:92
+msgid "No matching snapshots were found."
+msgstr "Нису пронађени одговарајући снимци."
+
+#: templates/partials/reset/custom-reset.php:142
+msgid "No plugins found."
+msgstr "Није пронађен ниједан додатак."
+
+#: includes/services/class-custom-reset-service.php:199
+msgid "No saved custom resets selected."
+msgstr "Није изабрано ниједно сачувано прилагођено ресетовање."
+
+#: templates/partials/reset/saved-resets.php:36
+msgid "No saved custom resets yet. Configure a Custom Reset above and click “Save custom reset”."
+msgstr "Још увек нема сачуваних прилагођених ресетовања. Конфигуришите прилагођено ресетовање изнад и кликните на “Сачувај прилагођено ресетовање”."
+
+#: templates/partials/tab-snapshots.php:94
+msgid "No snapshots found. Take your first snapshot above."
+msgstr "Није пронађен ниједан снимак. Направите први снимак изнад."
+
+#: includes/services/class-snapshot-service.php:74
+msgid "No snapshots selected."
+msgstr "Нема изабраних снимака."
+
+#: includes/admin/class-admin-page.php:312
+msgid "No tables exist only in the current database."
+msgstr "Нема табела само у тренутној бази података."
+
+#: includes/admin/class-admin-page.php:313
+msgid "No tables exist only in the snapshot."
+msgstr "Нема табела само у снимку."
+
+#: templates/partials/reset/custom-reset.php:60
+msgid "No themes found."
+msgstr "Није пронађена ниједна тема."
+
+#: templates/partials/reset/custom-reset.php:230
+msgid "No users found."
+msgstr "Није пронађен ниједан корисник."
+
+#: templates/partials/tab-help.php:236
+msgid "No. Mila WP Reset is designed for single-site installations and refuses full resets on multisite networks."
+msgstr "Не. Mila WP Reset је намењен инсталацијама са једним сајтом и одбија комплетне ресетове на мултисајт мрежама."
+
+#: templates/partials/tab-tools.php:105
+msgid "Nothing to clean"
+msgstr "Ништа за чишћење"
+
+#: includes/services/class-collections-service.php:88
+msgid "On demand"
+msgstr "На захтев"
+
+#: templates/partials/tab-snapshots.php:300
+msgid "On the 1st day of each month at midnight"
+msgstr "Првог дана сваког месеца у поноћ"
+
+#: includes/services/class-automation-service.php:63
+msgid "Once every 30 days (Mila WP Reset)"
+msgstr "Једном сваких 30 дана (Mila WP Reset)"
+
+#: templates/partials/tab-snapshots.php:85
+msgid "One of these snapshots contains more than 10 tables. Snapshots can use a considerable amount of database storage, so review and delete the ones you no longer need."
+msgstr "Један од ових снимака садржи више од 10 табела. Снимци могу да користе знатну количину складишта базе података, па прегледајте и избришите оне који вам више нису потребни."
+
+#: templates/partials/tab-snapshots.php:196
+msgid "Only between specific hours"
+msgstr "Само између одређених сати"
+
+#: includes/admin/class-admin-page.php:308
+msgid "Only in current database"
+msgstr "Само у тренутној бази података"
+
+#: includes/admin/class-admin-page.php:309
+msgid "Only in snapshot"
+msgstr "Само у снимку"
+
+#: templates/partials/sidebar.php:23 templates/partials/tab-help.php:39
+msgid "Open Snapshots"
+msgstr "Отвори снимке"
+
+#: includes/admin/class-admin-menu.php:86
+msgid "Open panel"
+msgstr "Отворите панел"
+
+#: templates/partials/tab-help.php:36
+msgid "Open the Snapshots tab, give the snapshot a clear name like “Before testing” and click Take Snapshot. A snapshot saves a copy of your database so you can go back to that moment if something goes wrong."
+msgstr "Отворите картицу Снимци, дајте снимку јасан назив као што је “Пре тестирања” и кликните на Направите снимак. Снимак чува копију ваше базе података тако да се можете вратити у тај тренутак ако нешто крене наопако."
+
+#: includes/services/class-tools-catalog.php:188
+msgid "Options management tools"
+msgstr "Алати за управљање опцијама"
+
+#: includes/services/class-common-service.php:59
+msgid "PHP version"
+msgstr "PHP верзија"
+
+#: includes/services/class-tools-catalog.php:272
+msgid "Pages management tools"
+msgstr "Алати за управљање страницама"
+
+#: templates/partials/reset/site-reset.php:32
+msgid "Pages, posts, media and comments"
+msgstr "Странице, постови, медији и коментари"
+
+#: includes/services/class-common-service.php:92
+msgid "Parent theme"
+msgstr "Родитељска тема"
+
+#: includes/services/class-common-service.php:100
+msgid "Permalink structure"
+msgstr "Структура трајних веза"
+
+#: includes/services/class-tools-catalog.php:311
+msgid "Permanently deletes all pages currently in the Trash."
+msgstr "Трајно брише све странице које се тренутно налазе у Отпаду."
+
+#: includes/services/class-tools-catalog.php:265
+msgid "Permanently deletes all posts currently in the Trash."
+msgstr "Трајно брише све постове који се тренутно налазе у Отпаду."
+
+#: includes/services/class-tools-catalog.php:157
+msgid "Permanently deletes comments that are sitting in the Trash."
+msgstr "Трајно брише коментаре који се налазе у Отпаду."
+
+#: templates/partials/tab-collections.php:42
+msgid "Pick the tools to include in this collection. “Clear local storage” is browser-only and cannot be scheduled."
+msgstr "Изаберите алате које ћете укључити у ову колекцију. “Обриши локалну меморију” је само за прегледач и не може се заказати."
+
+#: includes/services/class-common-service.php:101
+msgid "Plain"
+msgstr "Обичне"
+
+#. %s: HTTP status code.
+#: includes/admin/class-admin-page.php:220
+msgid "Please confirm"
+msgstr "Молимо потврдите"
+
+#: includes/services/class-collections-service.php:159
+msgid "Please enter a collection name."
+msgstr "Унесите назив колекције."
+
+#: includes/services/class-custom-reset-service.php:123
+msgid "Please enter a name for the custom reset."
+msgstr "Унесите назив за прилагођено ресетовање."
+
+#: includes/admin/class-admin-page.php:238
+msgid "Please enter a name."
+msgstr "Унесите име."
+
+#: includes/admin/class-admin-page.php:244 includes/models/class-snapshot-repository.php:224
+msgid "Please enter a snapshot name."
+msgstr "Унесите назив снимка."
+
+#: templates/partials/reset/custom-reset.php:133
+msgid "Plugin"
+msgstr "Додатак"
+
+#: templates/partials/tab-settings.php:104
+msgid "Plugin Data"
+msgstr "Подаци додатка"
+
+#: templates/partials/reset/custom-reset.php:321
+msgid "Plugin settings, install date and activity log"
+msgstr "Подешавања додатка, датум инсталације и дневник активности"
+
+#: includes/services/class-common-service.php:151
+msgid "Plugin version"
+msgstr "Верзија додатка"
+
+#: includes/services/class-common-service.php:138
+msgid "Plugins directory writable"
+msgstr "Директоријум додатака је уписив"
+
+#: includes/admin/class-admin-page.php:286
+msgid "Plugins:"
+msgstr "Додаци:"
+
+#: includes/services/class-tools-catalog.php:226
+msgid "Posts management tools"
+msgstr "Алати за управљање објавама"
+
+#: includes/admin/class-admin-page.php:256
+msgid "Preparing SQL export…"
+msgstr "Припрема SQL извоза…"
+
+#: includes/admin/class-admin-page.php:216
+msgid "Processing…"
+msgstr "Обрада…"
+
+#: templates/partials/reset/custom-reset.php:157 templates/partials/reset/custom-reset.php:241
+msgid "Protected"
+msgstr "Заштићено"
+
+#: includes/services/class-tools-catalog.php:125
+msgid "Purge cache"
+msgstr "Очисти кеш меморију"
+
+#: templates/partials/sidebar.php:31
+msgid "Quick links"
+msgstr "Брзе везе"
+
+#: templates/partials/tab-help.php:27
+msgid "Quick start in 4 steps"
+msgstr "Брзи почетак у 4 корака"
+
+#. 1: tool title, 2: number of affected items.
+#: includes/services/class-tools-service.php:89
+msgid "Ran \"%1$s\" - affected items: %2$d."
+msgstr "Покренуо \"%1$s\" - погођених ставки: %2$d."
+
+#. 1: collection name, 2: number of tools.
+#: includes/services/class-collections-service.php:376
+msgid "Ran collection \"%1$s\" (%2$d tools)."
+msgstr "Покренуо је колекцију „%1$s“ (алатке %2$d)."
+
+#: templates/partials/tab-help.php:53
+msgid "Read the confirmation and type RESET when asked"
+msgstr "Прочитајте потврду и упишите RESET када се то затражи"
+
+#: templates/partials/tab-help.php:173
+msgid "Rebuilds the database like a fresh WordPress installation while keeping all administrator accounts, files, uploads, themes, plugins and basic site settings."
+msgstr "Обнавља базу података као нову WordPress инсталацију уз задр?авање свих администраторских налога, фајлова, отпремања, тема, додатака и основних поде?авања сајта."
+
+#: includes/services/class-tools-catalog.php:195
+msgid "Rebuilds the options table with WordPress defaults. Site title, URLs, admin email, timezone, language, the active theme and active plugins are restored afterwards, and Mila WP Reset data is kept."
+msgstr "Обнавља табелу опција са WordPress подразумеваним вредностима. Наслов сајта, УРЛ адресе, адреса е-поште администратора, временска зона, језик, активна тема и активни додаци се враћају након тога, а Mila WP Reset подаци се чувају."
+
+#: templates/partials/tab-settings.php:78
+msgid "Recent Activity"
+msgstr "Недавна активност"
+
+#: includes/models/class-filesystem-helper.php:156
+msgid "Refusing to remove a protected WordPress root directory."
+msgstr "Одбијање уклањања заштићеног WordPress основног директоријума."
+
+#: templates/partials/tab-settings.php:60
+msgid "Remember the last opened tab"
+msgstr "Запамти последњи отворени таб"
+
+#: templates/partials/reset/full-reset.php:30 templates/partials/reset/site-reset.php:30
+msgid "Removed"
+msgstr "Уклоњено"
+
+#: templates/partials/tab-help.php:179
+msgid "Removes all database data and site files. Only administrator accounts, Mila WP Reset (files and data) and database tables that do not use the WordPress prefix are kept."
+msgstr "Уклања све податке базе података и датотеке сајта. ?увају се само администраторски налози, Mila WP Reset (датотеке и подаци) и табеле базе података које не користе префикс WordPress."
+
+#: includes/services/class-tools-catalog.php:211
+msgid "Removes all widget instances and clears every sidebar and widget area."
+msgstr "Уклања све инстанце виџета и брише сваку бочну траку и област виџета."
+
+#: templates/partials/tab-help.php:174
+msgid "Removes:"
+msgstr "Уклања:"
+
+#: templates/partials/tab-help.php:240
+msgid "Removing Mila WP Reset through the Plugins screen deletes its options, per-user preferences, scheduled events and every snapshot table. This cannot be undone, so download any snapshot you want to keep first."
+msgstr "Уклањање Mila WP Reset преко екрана додатака брише његове опције, подешавања по кориснику, заказане догађаје и сваку табелу снимака. Ово се не може опозвати, па прво преузмите било који снимак који желите да задржите."
+
+#. %s: HTTP status code.
+#: includes/admin/class-admin-page.php:219
+msgid "Request failed (%s)."
+msgstr "Захтев није успео (%s)."
+
+#: templates/admin-page.php:18 templates/partials/reset/custom-reset.php:347 templates/partials/reset/full-reset.php:59 templates/partials/reset/site-reset.php:60
+#: templates/partials/tab-help.php:84 templates/partials/tab-tools.php:20
+msgid "Reset"
+msgstr "Ресет"
+
+#: includes/services/class-tools-catalog.php:194
+msgid "Reset all options"
+msgstr "Ресетујте све опције"
+
+#: includes/admin/class-admin-page.php:233
+msgid "Reset completed. Reloading…"
+msgstr "Ресет завршен. Освежавање…"
+
+#. 1: error message, 2: backup table prefix.
+#: includes/services/class-full-reset-service.php:430
+msgid "Reset failed: %1$s. Backup tables with the %2$s prefix were kept for manual recovery."
+msgstr "Ресетовање није успело: %1$s. Резервне табеле са префиксом %2$s су сачуване за ручни опоравак."
+
+#. %s: error message.
+#: includes/services/class-full-reset-service.php:440
+msgid "Reset failed: %s"
+msgstr "Ресетовање није успело: %s"
+
+#: includes/admin/class-admin-page.php:231
+msgid "Reset now"
+msgstr "Ресетујте сада"
+
+#: includes/services/class-tools-catalog.php:346
+msgid "Reset user roles"
+msgstr "Ресетујте улоге корисника"
+
+#: templates/admin-page.php:52
+msgid "Reset, snapshot and clean your WordPress site from one safe control panel."
+msgstr "Ресетујте, направите снимак и очистите WordPress сајт са једне безбедне контролне табле."
+
+#: templates/partials/tab-help.php:68
+msgid "Resets and tools are permanent and there is no undo button. Snapshots protect database data only - always keep a separate full backup of your files as well."
+msgstr "Ресетовања и алати су трајни и не постоји дугме за поништавање. Снимци штите само податке базе података - увек чувају и засебну пуну резервну копију ваших датотека."
+
+#: includes/admin/class-admin-page.php:232
+msgid "Resetting your site. Please wait…"
+msgstr "Ресетовање сајта. Сачекајте…"
+
+#: includes/admin/class-admin-page.php:307 templates/partials/tab-snapshots.php:143
+msgid "Restore"
+msgstr "Врати"
+
+#: includes/admin/class-admin-page.php:248
+msgid "Restore snapshot"
+msgstr "Врати снимак"
+
+#: templates/partials/tab-help.php:216
+msgid "Restore the snapshot you took before the action. That brings your database tables back to the saved state. Files deleted by a tool or by Full Reset cannot be restored from a snapshot - for those you need a full backup from your hosting provider or backup plugin."
+msgstr "Вратите снимак који сте направили пре акције. Тиме се табеле ваше базе података враћају у сачувано стање. Датотеке обрисане алатом или комплетним ресетом не могу се вратити из снимка - за њих вам је потребна пуна резервна копија од провајдера хостинга или додатка за резервне копије."
+
+#. 1: snapshot WordPress version, 2: current WordPress version.
+#: includes/admin/class-admin-page.php:249
+msgid "Restore this snapshot? The database tables will be replaced with the snapshot copy. This cannot be undone."
+msgstr "Желите ли да вратите овај снимак? Табеле базе података ће бити замењене копијом снимка. Ово се не може поништити."
+
+#. %s: snapshot name.
+#: includes/models/class-snapshot-repository.php:547
+msgid "Restored snapshot \"%s\"."
+msgstr "Враћени снимак „%s“."
+
+#: includes/services/class-tools-catalog.php:347
+msgid "Restores the default WordPress roles and capabilities. Custom roles are removed; users who had only custom roles lose those roles. The Administrator role and its capabilities are kept unchanged."
+msgstr "Вра?а подразумеване WordPress улоге и могу?ности. Прилаго?ене улоге су уклоњене; корисници који су имали само прилаго?ене улоге губе те улоге. Улога Администратор и њене могу?ности остају непромењене."
+
+#: includes/admin/class-admin-page.php:326
+msgid "Restoring snapshot. Reloading…"
+msgstr "Враћање снимка. Освежавање…"
+
+#: includes/admin/class-admin-page.php:247
+msgid "Restoring snapshot…"
+msgstr "Враћање снимка…"
+
+#: templates/partials/reset/saved-resets.php:24
+msgid "Reuse a saved configuration with one click or remove the ones you no longer need."
+msgstr "Поново користите сачувану конфигурацију једним кликом или уклоните оне које вам више нису потребне."
+
+#: templates/partials/reset/custom-reset.php:223
+msgid "Roles"
+msgstr "Улоге"
+
+#: includes/admin/class-admin-page.php:224 templates/partials/reset/saved-resets.php:52 templates/partials/tab-collections.php:161 templates/partials/tab-tools.php:58
+msgid "Run"
+msgstr "Покрени"
+
+#: templates/partials/tab-collections.php:128
+msgid "Run a collection immediately or delete collections you no longer need."
+msgstr "Одмах покрените колекцију или избришите колекције које вам више нису потребне."
+
+#: templates/partials/tab-help.php:134
+msgid "Run a collection on demand, or schedule it daily, weekly or monthly."
+msgstr "Покрените колекцију на захтев или је закажите дневно, недељно или месечно."
+
+#: includes/admin/class-admin-page.php:274
+msgid "Run collection"
+msgstr "Покрени колекцију"
+
+#: templates/partials/tab-collections.php:18
+msgid "Run daily"
+msgstr "Покрени дневно"
+
+#: templates/partials/sidebar.php:19
+msgid "Run destructive actions on staging first when possible."
+msgstr "Прво покрените деструктивне радње када је то могуће."
+
+#: includes/admin/class-admin-page.php:275
+msgid "Run every tool in this collection now? This cannot be undone."
+msgstr "Покренути сада све алатке у овој колекцији? Ово се не може поништити."
+
+#: templates/partials/tab-collections.php:20
+msgid "Run monthly (every 30 days)"
+msgstr "Покрени месечно (сваких 30 дана)"
+
+#: templates/partials/tab-collections.php:17
+msgid "Run on demand"
+msgstr "Покрени на захтев"
+
+#: includes/admin/class-admin-page.php:261
+msgid "Run this tool"
+msgstr "Покрените овај алат"
+
+#: templates/partials/tab-collections.php:19
+msgid "Run weekly"
+msgstr "Покрени недељно"
+
+#: includes/rest/class-collections-controller.php:174
+msgid "Running collection failed"
+msgstr "Покретање колекције није успело"
+
+#: includes/admin/class-admin-page.php:269
+msgid "Running collection…"
+msgstr "Покретање колекције…"
+
+#: includes/rest/class-custom-reset-controller.php:172
+msgid "Running custom reset failed"
+msgstr "Покретање прилагођеног ресетовања није успело"
+
+#: includes/admin/class-admin-page.php:243
+msgid "Running custom reset…"
+msgstr "Покретање прилагођеног ресета…"
+
+#: includes/admin/class-admin-page.php:263
+msgid "Running tool…"
+msgstr "Покретање алата…"
+
+#: templates/partials/tab-help.php:301
+msgid "Safety checklist before you start"
+msgstr "Безбедносна контролна листа пре почетка"
+
+#: templates/partials/tab-snapshots.php:24
+msgid "Saturday"
+msgstr "Субота"
+
+#: templates/partials/tab-collections.php:104
+msgid "Save"
+msgstr "Сачувај"
+
+#: templates/partials/tab-collections.php:108
+msgid "Save and run"
+msgstr "Сачувај и покрени"
+
+#: includes/admin/class-admin-page.php:234 includes/admin/class-admin-page.php:237 templates/partials/reset/custom-reset.php:333
+msgid "Save custom reset"
+msgstr "Сачувајте прилагођено ресетовање"
+
+#: templates/partials/tab-snapshots.php:309
+msgid "Save schedule"
+msgstr "Сачувај распоред"
+
+#: templates/partials/tab-settings.php:68
+msgid "Save settings"
+msgstr "Сачувај подешавања"
+
+#: templates/partials/tab-help.php:102
+msgid "Save, restore, download and compare copies of your database. You can also schedule automatic snapshots every hour, day, week or month."
+msgstr "Сачувајте, вратите, преузмите и упоредите копије ваше базе података. Такође можете да закажете аутоматске снимке сваког сата, дана, недеље или месеца."
+
+#: templates/partials/tab-collections.php:123
+msgid "Saved Collections"
+msgstr "Сачуване колекције"
+
+#: templates/partials/reset/saved-resets.php:19
+msgid "Saved Custom RESETs"
+msgstr "Сачувани прилагођени ресетови"
+
+#: templates/partials/reset/custom-reset.php:317
+msgid "Saved collections and their schedules"
+msgstr "Сачуване колекције и њихови распореди"
+
+#. %s: custom reset name.
+#: includes/services/class-custom-reset-service.php:146
+msgid "Saved custom reset \"%s\"."
+msgstr "Сачувано прилагођено ресетовање „%s“."
+
+#: templates/partials/reset/custom-reset.php:313
+msgid "Saved custom reset configurations"
+msgstr "Сачуване прилагођене конфигурације ресетовања"
+
+#: includes/services/class-common-service.php:159 templates/partials/tab-settings.php:116
+msgid "Saved custom resets"
+msgstr "Сачувана прилагођена ресетовања"
+
+#: includes/rest/class-custom-reset-controller.php:118
+msgid "Saving custom reset failed"
+msgstr "Чување прилагођеног ресетовања није успело"
+
+#: includes/rest/class-automation-controller.php:53
+msgid "Saving snapshot schedule failed"
+msgstr "Чување распореда снимака није успело"
+
+#: templates/partials/tab-snapshots.php:164
+msgid "Schedule Snapshots"
+msgstr "Закажи снимке"
+
+#. %s: collection name.
+#: includes/services/class-automation-service.php:465
+msgid "Scheduled collection \"%s\" was skipped because its creator no longer has the required permissions."
+msgstr "Заказана колекција \"%s\" је прескочена јер њен креатор више нема потребне дозволе."
+
+#. %s: error message.
+#: includes/services/class-automation-service.php:479
+msgid "Scheduled collection failed: %s"
+msgstr "Заказано прикупљање није успело: %s"
+
+#: templates/partials/tab-help.php:228
+msgid "Schedules use WP-Cron, which only runs when someone visits your site. On a site with very little traffic, tasks can run late. For exact timing, set up a real server cron job that calls wp-cron.php every few minutes."
+msgstr "Распореди користе WP-Cron, који се покреће само када неко посети ваш сајт. На сајту са врло мало саобраћаја, задаци могу каснити. За тачан тајминг, подесите прави серверски црон посао који позива wп-црон.пхп сваких неколико минута."
+
+#: includes/admin/class-admin-page.php:319
+msgid "Schema changed"
+msgstr "Шема промењена"
+
+#: includes/admin/class-admin-page.php:320
+msgid "Schema identical"
+msgstr "Шема идентична"
+
+#: includes/admin/class-admin-page.php:260
+msgid "Select at least one item first."
+msgstr "Прво изаберите најмање једну ставку."
+
+#: includes/services/class-collections-service.php:181
+msgid "Select at least one tool for the collection."
+msgstr "Изаберите најмање један алат за колекцију."
+
+#: includes/admin/class-admin-page.php:273
+msgid "Select at least one tool."
+msgstr "Изаберите најмање један алат."
+
+#: templates/partials/tab-collections.php:148
+msgid "Select collection"
+msgstr "Изаберите колекцију"
+
+#: templates/partials/reset/saved-resets.php:43
+msgid "Select custom reset"
+msgstr "Изаберите прилагођено ресетовање"
+
+#: templates/partials/tab-snapshots.php:102
+msgid "Select snapshot"
+msgstr "Изаберите снимак"
+
+#: includes/services/class-common-service.php:67
+msgid "Server OS"
+msgstr "Оперативни систем сервера"
+
+#: includes/services/class-common-service.php:52
+msgid "Server environment"
+msgstr "Окружење сервера"
+
+#: includes/services/class-common-service.php:55
+msgid "Server software"
+msgstr "Серверски софтвер"
+
+#: templates/admin-page.php:34 templates/partials/tab-help.php:144
+msgid "Settings"
+msgstr "Подешавања"
+
+#: includes/admin/class-admin-page.php:296 templates/partials/reset/custom-reset.php:321
+msgid "Settings and visibility"
+msgstr "Подешавања и видљивост"
+
+#: includes/admin/class-admin-page.php:279
+msgid "Settings saved."
+msgstr "Подешавања су сачувана."
+
+#: templates/partials/tab-settings.php:53
+msgid "Show contextual help banners"
+msgstr "Прикажи банере помоћи"
+
+#: templates/partials/reset/saved-resets.php:58 templates/partials/tab-collections.php:167 templates/partials/tab-snapshots.php:114
+msgid "Show details"
+msgstr "Прикажи детаље"
+
+#: templates/partials/sidebar.php:37
+msgid "Site Health"
+msgstr "Стање сајта"
+
+#: templates/partials/reset/site-reset.php:19 templates/partials/tab-help.php:88 templates/partials/tab-help.php:172
+msgid "Site Reset"
+msgstr "Ресет сајта"
+
+#: templates/partials/tab-help.php:220
+msgid "Site Reset and Full Reset keep every Administrator account, including the one you are logged in with. Custom Reset can keep all users or only the ones you tick, but Administrator accounts are always kept. The Delete all users tool removes every user except Administrator accounts and reassigns their content to your account."
+msgstr "Ресет сајта и комплетан ресет задр?авају сваки администраторски налог, укљу?ују?и налог са којим сте пријављени. Прилаго?ени ресет мо?е задр?ати све кориснике или само оне које озна?ите, али администраторски налози се увек задр?авају. Алат ?Обри?и све кориснике? уклања све кориснике осим администраторских налога и преноси њихов садр?ај на ва? налог."
+
+#: templates/partials/tab-help.php:193
+msgid "Site Reset and Full Reset remove Mila WP Reset snapshots and plugin options. If you may need a snapshot later, download its SQL file first or use Custom Reset and keep the plugin data."
+msgstr "Ресет сајта и комплетан ресет уклањају снимке и опције додатка Mila WP Reset. Ако ће вам снимак касније можда затребати, прво преузмите његову SQL датотеку или користите прилагођени ресет и задржите податке додатка."
+
+#: templates/partials/reset/site-reset.php:25
+msgid "Site Reset restores your database to a fresh WordPress installation while keeping your files and essential site settings. All of the following items are removed:"
+msgstr "Ресет сајта враћа вашу базу података на стање нове WordPress инсталације, а задржава ваше датотеке и основна подешавања сајта. Уклањају се следеће ставке:"
+
+#: templates/partials/tab-settings.php:41
+msgid "Site Reset, Full Reset and Custom Reset with saved configurations"
+msgstr "Ресет сајта, комплетан ресет и прилагођени ресет са сачуваним конфигурацијама"
+
+#: includes/services/class-common-service.php:121 templates/partials/reset/custom-reset.php:281
+msgid "Site URL"
+msgstr "УРЛ сајта"
+
+#: includes/admin/class-admin-page.php:290
+msgid "Site info:"
+msgstr "Информације о сајту:"
+
+#: templates/admin-page.php:55
+msgid "Site overview"
+msgstr "Преглед сајта"
+
+#: templates/partials/reset/custom-reset.php:277
+msgid "Site title"
+msgstr "Наслов сајта"
+
+#: templates/partials/reset/site-reset.php:44
+msgid "Site title, tagline, URLs, admin email, timezone, language and date formats"
+msgstr "Наслов сајта, слоган, УРЛ адресе, администраторска е-пошта, временска зона, језик и формати датума"
+
+#: templates/partials/tab-snapshots.php:237
+msgid "Skip these days"
+msgstr "Прескочите ове дане"
+
+#: templates/partials/tab-help.php:267
+msgid "Snapshot"
+msgstr "Снимак"
+
+#: templates/partials/tab-snapshots.php:122
+msgid "Snapshot ID"
+msgstr "ИД снимка"
+
+#: includes/rest/class-snapshot-controller.php:196
+msgid "Snapshot bulk deletion failed"
+msgstr "Групно брисање снимака није успело"
+
+#: includes/admin/class-admin-page.php:255
+msgid "Snapshot comparison"
+msgstr "Поређење снимка"
+
+#: includes/rest/class-snapshot-controller.php:160
+msgid "Snapshot comparison failed"
+msgstr "Поређење снимка није успело"
+
+#: includes/admin/class-admin-page.php:245
+msgid "Snapshot created."
+msgstr "Снимак је направљен."
+
+#: includes/rest/class-snapshot-controller.php:124
+msgid "Snapshot creation failed"
+msgstr "Креирање снимка није успело"
+
+#: includes/admin/class-admin-page.php:246
+msgid "Snapshot deleted."
+msgstr "Снимак је обрисан."
+
+#: includes/rest/class-snapshot-controller.php:178
+msgid "Snapshot deletion failed"
+msgstr "Брисање снимка није успело"
+
+#: includes/admin/class-admin-page.php:257
+msgid "Snapshot downloaded."
+msgstr "Снимак је преузет."
+
+#: includes/models/class-snapshot-repository.php:459
+msgid "Snapshot metadata contains an invalid table entry."
+msgstr "Метаподаци снимка садрже неважећи унос табеле."
+
+#: templates/partials/tab-snapshots.php:57
+msgid "Snapshot name"
+msgstr "Назив снимка"
+
+#: includes/models/class-snapshot-repository.php:355 includes/models/class-snapshot-repository.php:429 includes/models/class-snapshot-repository.php:634 includes/models/class-snapshot-repository.php:750
+msgid "Snapshot not found."
+msgstr "Снимак није пронађен."
+
+#: includes/admin/class-admin-page.php:323
+msgid "Snapshot only"
+msgstr "Само у снимку"
+
+#: includes/rest/class-snapshot-controller.php:142
+msgid "Snapshot restore failed"
+msgstr "Враћање снимка није успело"
+
+#: includes/admin/class-admin-page.php:317
+msgid "Snapshot rows"
+msgstr "Редови снимка"
+
+#: includes/admin/class-admin-page.php:278
+msgid "Snapshot schedule saved."
+msgstr "Распоред снимака је сачуван."
+
+#. %s: database table name.
+#: includes/models/class-snapshot-repository.php:473
+msgid "Snapshot table for %s is missing."
+msgstr "Табела снимка за %s недостаје."
+
+#: includes/admin/class-admin-page.php:293 includes/services/class-common-service.php:155 templates/admin-page.php:22 templates/admin-page.php:61
+#: templates/partials/reset/custom-reset.php:309 templates/partials/tab-help.php:100 templates/partials/tab-settings.php:112
+msgid "Snapshots"
+msgstr "Снимци"
+
+#: templates/partials/reset/custom-reset.php:309
+msgid "Snapshots and automated snapshot schedules"
+msgstr "Снимци и аутоматски распореди снимака"
+
+#: includes/admin/class-admin-page.php:226
+msgid "Something went wrong. Please try again."
+msgstr "Нешто је пошло по злу. Покушајте поново."
+
+#: templates/partials/tab-snapshots.php:228
+msgid "Starting at a specific time"
+msgstr "Почевши од одређеног времена"
+
+#: templates/partials/tab-snapshots.php:224
+msgid "Starting at midnight"
+msgstr "Почевши од поноћи"
+
+#: templates/partials/tab-snapshots.php:192
+msgid "Starting next hour"
+msgstr "Почевши од следећег сата"
+
+#: templates/partials/tab-snapshots.php:188 templates/partials/tab-snapshots.php:220
+msgid "Starting now"
+msgstr "Почевши сада"
+
+#. 1: weekday name, 2: time.
+#: templates/partials/tab-snapshots.php:29
+msgid "Starting now (every %1$s at %2$s)"
+msgstr "Почиње сада (сваких %1$s на %2$s)"
+
+#. %s: day number of the month, e.g. 20.
+#: templates/partials/tab-snapshots.php:35
+msgid "Starting now (every month on day %s at midnight)"
+msgstr "По?иње сада (сваког месеца %s. дана у поно?)"
+
+#: templates/partials/tab-help.php:86
+msgid "Starts your website over with a clean database. Choose the level of reset you need:"
+msgstr "Покреће ваш сајт изнова са чистом базом података. Изаберите ниво ресета који вам је потребан:"
+
+#: templates/partials/tab-settings.php:17
+msgid "Success"
+msgstr "Успех"
+
+#: templates/partials/tab-snapshots.php:25
+msgid "Sunday"
+msgstr "недеља"
+
+#: includes/admin/class-admin-page.php:281 templates/partials/sidebar.php:64
+msgid "System information"
+msgstr "Системске информације"
+
+#: templates/partials/tab-help.php:259
+msgid "Table"
+msgstr "Табела"
+
+#: templates/partials/tab-help.php:263
+msgid "Table prefix"
+msgstr "Префикс табела"
+
+#: templates/partials/tab-snapshots.php:134
+msgid "Tables"
+msgstr "Табеле"
+
+#: includes/admin/class-admin-page.php:298 templates/partials/reset/custom-reset.php:285
+msgid "Tagline"
+msgstr "Слоган"
+
+#: templates/partials/tab-snapshots.php:61
+msgid "Take Snapshot"
+msgstr "Направи снимак"
+
+#: templates/partials/tab-snapshots.php:51
+msgid "Take a Snapshot"
+msgstr "Направи снимак"
+
+#: templates/partials/tab-reset.php:19
+msgid "Take a snapshot before running a reset so you can restore your database if something goes wrong. Site and Custom resets keep your files; Full Reset removes them as well."
+msgstr "Направите снимак пре покретања ресетовања како бисте могли да вратите своју базу података ако нешто крене наопако. Сајт и прилагођена ресетовања чувају ваше датотеке; Потпуно ресетовање их такође уклања."
+
+#: templates/partials/tab-help.php:35
+msgid "Take a snapshot first"
+msgstr "Прво направите снимак"
+
+#: templates/partials/sidebar.php:17
+msgid "Take a snapshot of your database."
+msgstr "Направите снимак своје базе података."
+
+#: templates/partials/tab-help.php:105
+msgid "Take one before every reset or risky tool."
+msgstr "Узмите један пре сваког ресетовања или ризичне алатке."
+
+#: includes/services/class-tools-catalog.php:318
+msgid "Taxonomies management tools"
+msgstr "Алати за управљање таксономијама"
+
+#: templates/partials/tab-help.php:272
+msgid "Temporary stored data that helps pages load faster. Clearing the cache is safe; WordPress rebuilds it automatically."
+msgstr "Привремено сачувани подаци који помажу да се странице брже учитавају. Брисање кеша је безбедно; WordPress га аутоматски обнавља."
+
+#: templates/partials/tab-help.php:276
+msgid "Temporary values stored in the options table with an expiry time, often used for API responses and cache."
+msgstr "Привремене вредности ускладиштене у табели са опцијама са временом истека, често се користе за одговоре АПИ-ја и кеш."
+
+#: includes/models/class-tools-runner.php:413
+msgid "The .htaccess file does not exist."
+msgstr "Датотека .хтаццесс не постоји."
+
+#: includes/models/class-tools-runner.php:417
+msgid "The .htaccess file is not writable."
+msgstr "У датотеку .хтаццесс није могуће писати."
+
+#: templates/partials/tab-help.php:212
+msgid "The database stores your posts, pages, comments, users, settings and options. Files are everything in the WordPress folder: core files, themes, plugins and images inside wp-content/uploads. Snapshots copy the database tables only; they never copy files."
+msgstr "База података чува ваше постове, странице, коментаре, кориснике, подешавања и опције. Датотеке су све оно у WordPress фолдеру: основне датотеке, теме, додаци и слике унутар wп-цонтент/уплоадс. Снимци копирају само табеле базе података и никада не копирају датотеке."
+
+#: includes/admin/class-download-handler.php:36
+msgid "The download link expired. Reload the page and try again."
+msgstr "Веза за преузимање је истекла. Поново учитајте страницу и покушајте поново."
+
+#: templates/partials/tab-help.php:61
+msgid "The page reloads or the item counts refresh automatically. If the result is not what you expected, open Snapshots and restore the snapshot you created in step 1."
+msgstr "Страница се поново учитава или се ставка аутоматски освежава. Ако резултат није оно што сте очекивали, отворите Снимци и вратите снимак који сте направили у кораку 1."
+
+#: templates/partials/tab-help.php:157
+msgid "The page you are reading now: a plain-language guide, answers to common questions, a glossary of technical terms and a safety checklist."
+msgstr "Страница коју сада читате: водич на једноставном језику, одговори на уобичајена питања, речник техничких термина и безбедносна контролна листа."
+
+#: templates/partials/tab-help.php:232
+msgid "The plugin only allows administrators to run its actions and asks for confirmation before every destructive step. Still, always keep a recent full backup and test resets on a staging copy first, especially Full Reset and file-related tools."
+msgstr "Додатак дозвољава само администраторима да покрећу његове акције и тражи потврду пре сваког деструктивног корака. Ипак, увек чувајте недавну пуну резервну копију и прво тестирајте ресетовања на пробној копији сајта, посебно комплетан ресет и алате који дирају датотеке."
+
+#: templates/partials/tab-help.php:264
+msgid "The short beginning of every WordPress table name, usually wp_. Some hosts use a different prefix for security."
+msgstr "Кратак почетак сваког WordPress имена табеле, обично wп_. Неки домаћини користе другачији префикс ради сигурности."
+
+#: templates/partials/reset/custom-reset.php:51
+msgid "Theme"
+msgstr "Тема"
+
+#: includes/services/class-common-service.php:142
+msgid "Themes directory writable"
+msgstr "Директоријум тема је уписив"
+
+#: includes/admin/class-admin-page.php:284
+msgid "Themes:"
+msgstr "Теме:"
+
+#: templates/partials/reset/site-reset.php:52
+msgid "There is no undo. Type RESET below and confirm to continue."
+msgstr "Нема поништавања. Откуцајте RESET испод и потврдите да бисте наставили."
+
+#: templates/partials/reset/custom-reset.php:339
+msgid "There is no undo. Type RESET below and confirm to run this custom reset."
+msgstr "Нема поништавања. Откуцајте RESET испод и потврдите да покренете ово прилагођено ресетовање."
+
+#: includes/admin/class-admin-page.php:265
+msgid "This clears localStorage for this site in this browser."
+msgstr "Ово брише лоцалСтораге за овај сајт у овом прегледачу."
+
+#: includes/services/class-collections-service.php:340
+msgid "This collection has no tools to run."
+msgstr "Ова колекција нема алате за покретање."
+
+#: templates/partials/tab-help.php:20
+msgid "This guide explains every part of the plugin in plain language. You do not need to know how to code to use it safely - just follow the steps and read each confirmation before you continue."
+msgstr "Овај водич објашњава сваки део додатка на једноставном језику. Не морате да знате како да кодирате да бисте га безбедно користили - само пратите кораке и прочитајте сваку потврду пре него што наставите."
+
+#: templates/partials/reset/full-reset.php:51
+msgid "This is the most destructive reset. Your site will have no theme or other plugins afterwards. Type RESET below and confirm to continue."
+msgstr "Ово је најразорнији ресет. Ваш сајт након тога неће имати тему или друге додатке. Откуцајте RESET испод и потврдите да бисте наставили."
+
+#: templates/partials/tab-tools.php:72
+msgid "This tool does not report a count."
+msgstr "Овај алат не приказује број."
+
+#: templates/partials/tab-tools.php:76
+msgid "This tool does not touch files."
+msgstr "Овај алат не дира датотеке."
+
+#: templates/partials/tab-tools.php:80
+msgid "This tool does not touch the database."
+msgstr "Овај алат не дира базу података."
+
+#: templates/partials/tab-tools.php:80
+msgid "This tool may delete or change database data."
+msgstr "Овај алат може да обрише или промени податке у бази."
+
+#: templates/partials/tab-tools.php:76
+msgid "This tool may delete or change files."
+msgstr "Овај алат може да обрише или промени датотеке."
+
+#: templates/partials/tab-snapshots.php:22
+msgid "Thursday"
+msgstr "четвртак"
+
+#: templates/partials/reset/custom-reset.php:214
+msgid "Tick the users you want to retain after the reset:"
+msgstr "Означите кориснике које желите да задржите након ресетовања:"
+
+#: templates/partials/tab-snapshots.php:232
+msgid "Time"
+msgstr "Време"
+
+#: includes/admin/class-admin-page.php:297
+msgid "Title"
+msgstr "Наслов"
+
+#. %s: tool name or slug.
+#: includes/rest/class-tools-controller.php:160
+msgid "Tool \"%s\" failed"
+msgstr "Алат „%s“ није успео"
+
+#: includes/rest/class-tools-controller.php:102 includes/rest/class-tools-controller.php:125
+msgid "Tool counting failed"
+msgstr "Бројање алата није успело"
+
+#: includes/admin/class-admin-page.php:264
+msgid "Tool finished."
+msgstr "Алат је завршио."
+
+#: templates/admin-page.php:26 templates/partials/tab-collections.php:173 templates/partials/tab-help.php:115
+msgid "Tools"
+msgstr "Алати"
+
+#: templates/partials/tab-tools.php:36
+msgid "Tools run immediately and cannot be undone. Each row shows how many items will be affected; tools with nothing to clean hide their action button."
+msgstr "Алати се покрећу одмах и не могу се опозвати. Сваки ред показује на колико ставки ће то утицати; алати који немају ништа за чишћење сакривају своје дугме за акцију."
+
+#: templates/partials/tab-snapshots.php:130
+msgid "Total rows"
+msgstr "Укупно редова"
+
+#: templates/partials/tab-help.php:275
+msgid "Transients"
+msgstr "Пролазни подаци"
+
+#: includes/services/class-tools-catalog.php:407
+msgid "Truncates custom tables created by themes or plugins. Custom tables are tables with the WordPress table prefix that are not part of WordPress core."
+msgstr "Скраћује прилагођене табеле које су креирале теме или додаци. Прилагођене табеле су табеле са WordPress префиксом табеле које нису део WordPress језгра."
+
+#: templates/partials/tab-snapshots.php:20
+msgid "Tuesday"
+msgstr "уторак"
+
+#: templates/partials/tab-snapshots.php:174
+msgid "Turn the automatic schedule on or off without losing your saved choices."
+msgstr "Укључите или искључите аутоматски распоред без губитка сачуваних избора."
+
+#: includes/admin/class-admin-page.php:227
+msgid "Type RESET in the confirmation field first."
+msgstr "Прво унесите RESET у поље за потврду."
+
+#: templates/partials/reset/custom-reset.php:343 templates/partials/reset/full-reset.php:55 templates/partials/reset/site-reset.php:56
+msgid "Type RESET to confirm"
+msgstr "Унесите RESET да бисте потврдили"
+
+#: includes/admin/class-admin-page.php:299
+msgid "URL"
+msgstr "УРЛ"
+
+#: templates/partials/reset/custom-reset.php:124
+msgid "Uncheck to activate, deactivate or delete individual plugins after the reset."
+msgstr "Опозовите избор да бисте активирали, деактивирали или избрисали појединачне додатке након ресетовања."
+
+#: templates/partials/reset/custom-reset.php:42
+msgid "Uncheck to activate, deactivate or delete individual themes after the reset."
+msgstr "Опозовите избор да бисте активирали, деактивирали или избрисали појединачне теме након ресетовања."
+
+#: templates/partials/reset/custom-reset.php:210
+msgid "Uncheck to choose exactly which users survive the reset. Administrator accounts and the current user are always kept."
+msgstr "Опозовите избор да бисте та?но изабрали који корисници ?е пре?ивети ресетовање. Администраторски налози и тренутни корисник се увек задр?авају."
+
+#: templates/partials/reset/custom-reset.php:302
+msgid "Uncheck to choose which Mila WP Reset data should survive the reset."
+msgstr "Опозовите избор да бисте изабрали који Mila WP Reset подаци треба да преживе ресетовање."
+
+#: templates/partials/reset/custom-reset.php:271
+msgid "Uncheck to set a new site title, tagline, URL or admin email during the reset."
+msgstr "Опозовите избор да бисте подесили нови наслов сајта, слоган, УРЛ или адресу е-поште администратора током ресетовања."
+
+#. %s: comment filter slug.
+#: includes/models/class-tools-runner.php:550
+msgid "Unknown comment filter: %s"
+msgstr "Непознат филтер коментара: %s"
+
+#: includes/services/class-full-reset-service.php:219
+msgid "Unknown reset type."
+msgstr "Непознати тип ресетовања."
+
+#: includes/services/class-tools-service.php:32 includes/services/class-tools-service.php:79
+msgid "Unknown tool."
+msgstr "Непозната алатка."
+
+#. %s: tool slug.
+#: includes/models/class-tools-counter.php:89 includes/models/class-tools-runner.php:181
+msgid "Unknown tool: %s"
+msgstr "Непозната алатка: %s"
+
+#: includes/services/class-automation-service.php:232
+msgid "Updated the automated snapshot schedule (disabled)."
+msgstr "Ажуриран је аутоматски распоред снимака (онемогућено)."
+
+#: includes/services/class-automation-service.php:232
+msgid "Updated the automated snapshot schedule (enabled)."
+msgstr "Ажуриран је аутоматски распоред снимака (омогућено)."
+
+#: templates/partials/reset/full-reset.php:33
+msgid "Uploads and media files"
+msgstr "Отпремања и медијске датотеке"
+
+#: includes/services/class-common-service.php:134
+msgid "Uploads directory writable"
+msgstr "Директоријум за отпремање је уписив"
+
+#: templates/partials/tab-help.php:47
+msgid "Use Reset to start the site over, Tools for one small cleanup task, or Collections to run several tools together. Each tab is explained below."
+msgstr "Користите Ресет да бисте сајт покренули изнова, Алате за један мали задатак чишћења или Колекције за покретање више алата заједно. Сваки таб је објашњен испод."
+
+#: templates/partials/reset/custom-reset.php:222
+msgid "User"
+msgstr "Корисник"
+
+#: includes/services/class-tools-catalog.php:340
+msgid "Users and roles management tools"
+msgstr "Алати за управљање корисницима и улогама"
+
+#: templates/partials/reset/site-reset.php:34
+msgid "Users except administrator accounts"
+msgstr "Корисници осим администраторских налога"
+
+#: includes/admin/class-admin-page.php:288
+msgid "Users to keep:"
+msgstr "Корисници које треба задржати:"
+
+#: templates/partials/sidebar.php:68
+msgid "View system info"
+msgstr "Прикажи системске информације"
+
+#: templates/partials/tab-help.php:279
+msgid "WP-Cron"
+msgstr "WP-Cron"
+
+#: includes/services/class-common-service.php:109
+msgid "WP_DEBUG"
+msgstr "WP_DEBUG"
+
+#: includes/services/class-common-service.php:117
+msgid "WP_DEBUG_DISPLAY"
+msgstr "WP_DEBUG_DISPLAY"
+
+#: includes/services/class-common-service.php:113
+msgid "WP_DEBUG_LOG"
+msgstr "WP_DEBUG_LOG"
+
+#: templates/partials/tab-settings.php:18
+msgid "Warning"
+msgstr "Упозорење"
+
+#: templates/partials/tab-help.php:180
+msgid "Warning:"
+msgstr "Упозорење:"
+
+#. 1: snapshot WordPress version, 2: current WordPress version.
+#: includes/admin/class-admin-page.php:251
+msgid "Warning: this snapshot was taken on WordPress %1$s, while the site currently runs WordPress %2$s. Restoring a snapshot across different WordPress versions may cause issues."
+msgstr "Упозорење: овај снимак је направљен WordPress %1$s, док сајт тренутно ради WordPress %2$s. Враћање снимка у различитим WordPress верзијама може изазвати проблеме."
+
+#: templates/partials/tab-snapshots.php:21
+msgid "Wednesday"
+msgstr "среда"
+
+#: includes/services/class-collections-service.php:90
+msgid "Weekly"
+msgstr "Недељно"
+
+#: templates/partials/tab-help.php:76
+msgid "What each tab does"
+msgstr "Шта ради сваки таб"
+
+#: templates/partials/tab-help.php:219
+msgid "What happens to other users?"
+msgstr "Шта се дешава са осталим корисницима?"
+
+#: templates/partials/tab-help.php:239
+msgid "What happens when I uninstall the plugin?"
+msgstr "Шта се дешава када деинсталирам додатак?"
+
+#: templates/partials/tab-help.php:211
+msgid "What is the difference between the database and files?"
+msgstr "Која је разлика између базе података и датотека?"
+
+#: templates/partials/tab-settings.php:61
+msgid "When disabled, the panel always opens on the Reset tab for this user."
+msgstr "Када је онемогућено, табла се увек отвара на картици Ресет за овог корисника."
+
+#: templates/partials/tab-help.php:120
+msgid "When the count is 0 the action button is hidden because there is nothing to clean."
+msgstr "Када је број 0, дугме за акцију је скривено јер нема шта да се чисти."
+
+#: templates/partials/tab-help.php:256
+msgid "Where WordPress stores your posts, pages, comments, users, settings and options."
+msgstr "Где WordPress чува ваше постове, странице, коментаре, кориснике, подешавања и опције."
+
+#: templates/partials/tab-help.php:166
+msgid "Which reset should I choose?"
+msgstr "Који ресет да изаберем?"
+
+#: templates/partials/tab-help.php:227
+msgid "Why did my scheduled snapshot or collection not run on time?"
+msgstr "Зашто се заказани снимак или колекција нису извршили на време?"
+
+#: templates/partials/tab-help.php:223
+msgid "Why is a tool button missing?"
+msgstr "Зашто недостаје дугме алата?"
+
+#: templates/partials/tab-help.php:207
+msgid "Will I lose my images, theme or plugins?"
+msgstr "Да ли ћу изгубити слике, тему или додатке?"
+
+#: includes/services/class-common-service.php:81 templates/admin-page.php:57
+msgid "WordPress"
+msgstr "WordPress"
+
+#: includes/models/class-full-reset-runner.php:398
+msgid "WordPress could not be reinstalled."
+msgstr "WordPress није било могуће поново инсталирати."
+
+#: includes/services/class-common-service.php:84 templates/partials/tab-snapshots.php:126
+msgid "WordPress version"
+msgstr "WordPress верзија"
+
+#: templates/partials/tab-help.php:280
+msgid "WordPress’s built-in scheduler. Scheduled snapshots and collections run through WP-Cron when the site receives traffic."
+msgstr "Уграђени WordPress планер. Заказани снимци и колекције се покрећу преко WP-Cron-а када сајт добије посете."
+
+#: templates/partials/tab-help.php:249
+msgid "Words you may not know (glossary)"
+msgstr "Речи које можда не знате (појмовник)"
+
+#: templates/partials/tab-help.php:187
+msgid "Works like Site Reset, but you decide what happens to each theme, plugin, user and site setting. You can also choose which Mila WP Reset data survives and save the whole configuration under a name for later use."
+msgstr "Ради као ресетовање сајта, али ви одлучујете шта ће се десити са сваком темом, додатком, корисником и подешавањем сајта. Такође можете изабрати који Mila WP Reset подаци ће преживети и сачувати целу конфигурацију под именом за каснију употребу."
+
+#: includes/services/class-common-service.php:135 includes/services/class-common-service.php:139 includes/services/class-common-service.php:143
+msgid "Yes"
+msgstr "Да"
+
+#: templates/partials/reset/custom-reset.php:239
+msgid "You"
+msgstr "Ви"
+
+#: includes/admin/class-admin-page.php:229
+msgid "You are about to perform a Full Reset. All database data and site files will be removed except administrator accounts and Mila WP Reset. This cannot be undone."
+msgstr "Управо ?ете извр?ити потпуно ресетовање. Сви подаци базе података и фајлови сајта би?е уклоњени осим администраторских налога и Mila WP Reset. Ово се не мо?е пони?тити."
+
+#: includes/admin/class-admin-page.php:228
+msgid "You are about to reset your database. All content, users except administrator accounts, and Mila WP Reset data will be removed. This cannot be undone."
+msgstr "Управо ?ете ресетовати своју базу података. Сав садр?ај, корисници осим администраторских налога и Mila WP Reset подаци ?е бити уклоњени. Ово се не мо?е пони?тити."
+
+#: includes/admin/class-admin-page.php:230
+msgid "You are about to run a custom reset using the options configured below. This cannot be undone."
+msgstr "Управо ћете покренути прилагођено ресетовање користећи опције конфигурисане у наставку. Ово се не може поништити."
+
+#: includes/admin/class-admin-page.php:262
+msgid "You are about to run:"
+msgstr "Управо ћете покренути:"
+
+#: templates/partials/reset/custom-reset.php:330
+msgid "You can store the configuration above under a name and run it again later from “Saved Custom RESETs”."
+msgstr "Конфигурацију изнад можете сачувати под називом и касније је поново покренути из „Сачуваних прилагођених ресетова“."
+
+#: includes/admin/class-admin-page.php:29
+msgid "You do not have permission to access this page."
+msgstr "Немате дозволу да приступите овој страници."
+
+#: includes/services/class-collections-service.php:186
+msgid "You do not have permission to add one or more selected tools to a collection."
+msgstr "Немате дозволу да додате један или више изабраних алата у колекцију."
+
+#: includes/admin/class-download-handler.php:27
+msgid "You do not have permission to download snapshots."
+msgstr "Немате дозволу за преузимање снимака."
+
+#: includes/services/class-full-reset-service.php:226
+msgid "You do not have permission to reset this site."
+msgstr "Немате дозволу да ресетујете овај сајт."
+
+#: includes/services/class-tools-service.php:134
+msgid "You do not have permission to run this tool."
+msgstr "Немате дозволу за покретање ове алатке."
+
+#: includes/admin/class-admin-page.php:301
+msgid "activate"
+msgstr "активирати"
+
+#: templates/partials/tab-help.php:180
+msgid "afterwards your site has no theme and no other plugins until you upload or install them again."
+msgstr "након тога ваш сајт нема тему нити друге додатке док их поново не отпремите или инсталирате."
+
+#: includes/utils/class-time-formatter.php:34
+msgid "d"
+msgstr "д"
+
+#: includes/admin/class-admin-page.php:302
+msgid "deactivate"
+msgstr "деактивирати"
+
+#: includes/admin/class-admin-page.php:303
+msgid "delete"
+msgstr "избрисати"
+
+#: templates/partials/tab-snapshots.php:58
+msgid "e.g. Before plugin update"
+msgstr "нпр. Пре ажурирања додатка"
+
+#: includes/admin/class-admin-page.php:236
+msgid "e.g. Before theme update"
+msgstr "нпр. Пре ажурирања теме"
+
+#: templates/partials/tab-collections.php:99
+msgid "e.g. Weekly clean-up"
+msgstr "нпр. Седмично чишћење"
+
+#: includes/utils/class-time-formatter.php:35
+msgid "h"
+msgstr "х"
+
+#: includes/utils/class-time-formatter.php:28
+msgid "just now"
+msgstr "управо сада"
+
+#: includes/utils/class-time-formatter.php:36
+msgid "m"
+msgstr "мин"
+
+#: includes/utils/class-time-formatter.php:33
+msgid "mo"
+msgstr "мес"
+
+#: templates/partials/tab-help.php:174
+msgid "posts, pages, media and comments, custom tables using the WordPress prefix, other users, and Mila WP Reset data including snapshots."
+msgstr "постови, странице, медији и коментари, прилагођене табеле које користе WordPress префикс, други корисници и Mila WP Reset подаци укључујући снимке."
+
+#: templates/partials/tab-help.php:88
+msgid "rebuilds the database but keeps files, uploads, themes and plugins."
+msgstr "обнавља базу података, али чува датотеке, отпремања, теме и додатке."
+
+#: templates/partials/tab-help.php:89
+msgid "removes database data and site files; only Administrator accounts and this plugin remain."
+msgstr "уклања податке базе података и датотеке сајта; остају само администраторски налози и овај додатак."
+
+#: includes/admin/class-admin-page.php:304 includes/admin/class-admin-page.php:318
+msgid "rows"
+msgstr "редова"
+
+#: includes/utils/class-time-formatter.php:37
+msgid "s"
+msgstr "с"
+
+#: includes/admin/class-admin-page.php:267
+msgid "the current theme will be deleted too"
+msgstr "тренутна тема ће такође бити избрисана"
+
+#: includes/admin/class-admin-page.php:266
+msgid "the current theme will be kept"
+msgstr "тренутна тема ће бити задржана"
+
+#: templates/partials/tab-snapshots.php:204
+msgid "to"
+msgstr "да"
+
+#: includes/utils/class-time-formatter.php:32
+msgid "y"
+msgstr "г"
+
+#: templates/partials/tab-help.php:90
+msgid "you choose what happens to themes, plugins, users, site info and plugin data."
+msgstr "ви бирате шта ће се десити са темама, додацима, корисницима, информацијама о сајту и подацима о додацима."
+
+#: templates/partials/tab-help.php:188
+msgid "you need fine control, for example keeping one editor account and activating a specific theme after the reset."
+msgstr "потребна вам је фина контрола, на пример задржавање једног налога уредника и активирање одређене теме након ресетовања."
+
+#: templates/partials/tab-help.php:175
+msgid "you want a clean database but want to keep your images, theme and plugins."
+msgstr "желите чисту базу података, али желите да задржите своје слике, тему и додатке."
+
+#: templates/partials/tab-help.php:181
+msgid "you want a completely clean installation, usually on a test or development site."
+msgstr "желите потпуно чисту инсталацију, обично на тестној или развојном сајту."
+

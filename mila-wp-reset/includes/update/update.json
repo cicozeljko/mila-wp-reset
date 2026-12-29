@@ -1,0 +1,17 @@
+
+{
+    "version": "1.1.0",
+    "download_url": "https://github.com/cicozeljko/mila-wp-reset/releases/download/1.1.0/mila-wp-reset.zip",
+    "homepage": "https://github.com/cicozeljko/mila-wp-reset",
+    "author": "Cico Zeljko",
+    "requires": "6.5",
+    "tested": "7.2",
+    "requires_php": "7.4",
+    "last_updated": "2026-12-23",
+    "sections": {
+        "description": "Mila WP Reset is a clean, self-contained reset toolkit for WordPress administrators and developers.",
+        "changelog": "<h4>Version 1.1.0</h4><ul><li>Bug fixes.</li><li>Performance improvements.</li></ul>",
+        "installation": "Install and activate the plugin.",
+        "faq": "Updates are delivered through GitHub."
+    }
+}

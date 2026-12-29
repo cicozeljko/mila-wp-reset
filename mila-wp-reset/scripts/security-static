@@ -1,0 +1,145 @@
+#!/usr/bin/env node
+/**
+ * Mila WP Reset static security analysis runner.
+ *
+ * Usage: node scripts/security-static
+ */
+
+'use strict';
+
+const { spawnSync } = require( 'child_process' );
+const fs = require( 'fs' );
+const path = require( 'path' );
+
+const root = path.resolve( __dirname, '..' );
+const isWindows = process.platform === 'win32';
+const php = process.env.MWR_PHP || 'php';
+const phpNoIni = process.env.MWR_PHP_NO_INI || php;
+
+let failed = false;
+
+function run( label, command, args, options = {} ) {
+	process.stdout.write( `\n=== ${ label }\n` );
+	const result = spawnSync( command, args, {
+		cwd: options.cwd || root,
+		env: { ...process.env, ...( options.env || {} ) },
+		encoding: 'utf8',
+		shell: Boolean( options.shell ),
+		maxBuffer: 64 * 1024 * 1024,
+	} );
+
+	if ( result.stdout ) {
+		process.stdout.write( result.stdout );
+	}
+	if ( result.stderr && ! /Module "openssl" is already loaded/.test( result.stderr ) ) {
+		process.stderr.write( result.stderr );
+	}
+
+	const status = result.status === null ? 1 : result.status;
+	if ( status !== 0 ) {
+		failed = true;
+		process.stderr.write( `FAILED: ${ label } (exit ${ status })\n` );
+	} else {
+		process.stdout.write( `PASSED: ${ label }\n` );
+	}
+	return result;
+}
+
+run( 'PHP syntax lint', phpNoIni, [ 'dev/tests/lint.php' ] );
+run( 'PHPCS + WPCS + PHPCompatibilityWP', phpNoIni, [
+	'-d',
+	'memory_limit=1G',
+	'dev/phpqa/vendor/bin/phpcs',
+	'--standard=dev/phpqa/phpcs.xml',
+	'--report=summary',
+] );
+run( 'PHPStan (WordPress level 10)', phpNoIni, [
+	'-d',
+	'memory_limit=1G',
+	'dev/phpqa/vendor/bin/phpstan',
+	'analyse',
+	'--configuration=dev/phpqa/phpstan.neon',
+	'--no-progress',
+] );
+run( 'Psalm static analysis', php, [
+	'-d',
+	'error_reporting=0',
+	'-d',
+	'display_errors=0',
+	'dev/phpqa/vendor/bin/psalm',
+	'--config=dev/phpqa/psalm.xml',
+	'--no-progress',
+	'--no-cache',
+] );
+run( 'Psalm taint analysis', php, [
+	'-d',
+	'error_reporting=0',
+	'-d',
+	'display_errors=0',
+	'dev/phpqa/vendor/bin/psalm',
+	'--config=dev/phpqa/psalm.xml',
+	'--taint-analysis',
+	'--no-progress',
+	'--no-cache',
+] );
+
+const opengrepBin = process.env.OPENGREP_BIN || ( isWindows
+	? path.join( root, 'dev', 'phpqa', 'opengrep', 'opengrep.exe' )
+	: path.join( root, 'dev', 'phpqa', 'opengrep', 'opengrep' ) );
+const opengrepConfig = path.join( 'dev', 'phpqa', 'opengrep.yml' );
+
+if ( ! fs.existsSync( opengrepBin ) ) {
+	failed = true;
+	process.stderr.write( '\nFAILED: Opengrep binary not found at ' + opengrepBin + '\n' );
+} else {
+	run( 'Opengrep rule validation', opengrepBin, [ 'validate', opengrepConfig ] );
+	const opengrepResult = run( 'Opengrep SAST scan', opengrepBin, [
+		'scan',
+		'--config=' + opengrepConfig,
+		'--json',
+		'--quiet',
+		'mila-wp-reset.php',
+		'uninstall.php',
+		'includes',
+		'templates',
+		'assets/js',
+	] );
+
+	let findings = [];
+	try {
+		const parsed = JSON.parse( opengrepResult.stdout || '{}' );
+		findings = Array.isArray( parsed.results ) ? parsed.results : [];
+	} catch ( error ) {
+		failed = true;
+		process.stderr.write( 'FAILED: could not parse Opengrep JSON output: ' + error.message + '\n' );
+	}
+
+	const baselineRule = 'dev.phpqa.mwr-php-dynamic-include';
+	const unexpected = findings.filter( ( finding ) => finding.check_id !== baselineRule );
+	const baselineFindings = findings.filter( ( finding ) => finding.check_id === baselineRule );
+	process.stdout.write( `Opengrep baseline findings (dynamic include triage): ${ baselineFindings.length }\n` );
+	if ( unexpected.length > 0 ) {
+		failed = true;
+		process.stderr.write( 'FAILED: unexpected Opengrep findings:\n' );
+		for ( const finding of unexpected ) {
+			process.stderr.write( `  ${ finding.path }:${ finding.start.line } [${ finding.check_id }] ${ finding.extra.message }\n` );
+		}
+	} else {
+		process.stdout.write( 'PASSED: no Opengrep findings outside documented baseline\n' );
+	}
+}
+
+const composerCommand = process.env.COMPOSER_BIN || ( isWindows ? 'composer.bat' : 'composer' );
+const localCa = path.join( root, 'dev', 'phpqa', 'cacert.pem' );
+const composerEnv = {};
+if ( ! process.env.COMPOSER_CAFILE && fs.existsSync( localCa ) ) {
+	composerEnv.COMPOSER_CAFILE = localCa;
+}
+run( 'Composer dependency audit', composerCommand, [ 'audit', '--format=plain' ], {
+	cwd: path.join( root, 'dev', 'phpqa' ),
+	shell: isWindows,
+	env: composerEnv,
+} );
+
+process.stdout.write( '\n' + ( failed ? 'STATIC SECURITY AUDIT: FAILED' : 'STATIC SECURITY AUDIT: PASSED' ) + '\n' );
+process.exit( failed ? 1 : 0 );

@@ -1,0 +1,2491 @@
+# Copyright (C) 2026 Mila
+# This file is distributed under the GPL-2.0-or-later license.
+msgid ""
+msgstr ""
+"Project-Id-Version: Mila WP Reset 1.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 17:59+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"X-Domain: mila-wp-reset\n"
+
+#. %s: compact elapsed time, e.g. "2d 4h".
+#: includes/utils/class-time-formatter.php:51
+msgid "%s ago"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:544
+msgid "(active)"
+msgstr ""
+
+#: templates/partials/tab-collections.php:41
+msgid "1. Select tools"
+msgstr ""
+
+#: templates/partials/tab-collections.php:78
+msgid "2. Schedule"
+msgstr ""
+
+#: templates/partials/tab-collections.php:96
+msgid "3. Name and save"
+msgstr ""
+
+#: templates/partials/tab-help.php:117
+msgid "37 small, focused cleanup tasks such as deleting spam comments, emptying the uploads folder, removing transients or resetting user roles."
+msgstr ""
+
+#: templates/partials/tab-settings.php:43
+msgid "37 targeted cleanup tools with live item counts"
+msgstr ""
+
+#: templates/partials/tab-collections.php:26
+msgid "A collection groups several tools so they can be run together with one click, or automatically on a daily, weekly or monthly schedule through WP-Cron."
+msgstr ""
+
+#: templates/partials/tab-help.php:132
+msgid "A collection is a saved list of tools that run together with one click. Build it once and reuse it whenever you need a quick clean-up."
+msgstr ""
+
+#: templates/partials/tab-help.php:284
+msgid "A must-use plugin placed in wp-content/mu-plugins. It is loaded automatically and cannot be deactivated from the dashboard."
+msgstr ""
+
+#: templates/partials/tab-help.php:268
+msgid "A saved copy of every database table that uses your WordPress table prefix at one moment in time. It does not include files."
+msgstr ""
+
+#: templates/partials/tab-help.php:104
+msgid "A snapshot contains database tables only - not images or theme/plugin files."
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:42
+msgid "A snapshot is a full copy of every database table using the WordPress table prefix. Restore it to rewind your database; files are not included, so snapshots do not replace full backups."
+msgstr ""
+
+#: templates/partials/tab-help.php:288
+msgid "A special file in wp-content that replaces a WordPress feature, for example object-cache.php or advanced-cache.php."
+msgstr ""
+
+#: templates/partials/tab-help.php:260
+msgid "A spreadsheet-like structure inside the database. WordPress core uses tables such as posts, options and users."
+msgstr ""
+
+#: templates/partials/tab-help.php:292
+msgid "A table created by a theme or plugin that uses your WordPress prefix but is not part of WordPress core."
+msgstr ""
+
+#: templates/partials/tab-settings.php:30
+msgid "About this plugin"
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:52 templates/partials/reset/custom-reset.php:134
+msgid "Activate"
+msgstr ""
+
+#. %s: theme name.
+#. %s: plugin name.
+#: templates/partials/reset/custom-reset.php:83 templates/partials/reset/custom-reset.php:168
+msgid "Activate %s"
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:72 templates/partials/reset/custom-reset.php:154
+msgid "Active"
+msgstr ""
+
+#: includes/services/class-common-service.php:96
+msgid "Active plugins"
+msgstr ""
+
+#: includes/services/class-common-service.php:88
+msgid "Active theme"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:300 templates/partials/reset/custom-reset.php:289
+msgid "Admin email"
+msgstr ""
+
+#: templates/partials/reset/full-reset.php:42 templates/partials/reset/site-reset.php:42
+msgid "All Administrator accounts"
+msgstr ""
+
+#: templates/partials/reset/full-reset.php:32
+msgid "All database data: posts, pages, comments, options, non-administrator users and custom tables"
+msgstr ""
+
+#: templates/partials/reset/full-reset.php:34
+msgid "All themes and all plugins except Mila WP Reset"
+msgstr ""
+
+#: templates/partials/sidebar.php:52
+msgid "All tools"
+msgstr ""
+
+#. 1: frequency, 2: site date and time.
+#: includes/services/class-automation-service.php:385
+msgid "Auto snapshot (%1$s) - %2$s"
+msgstr ""
+
+#. %s: error message.
+#: includes/services/class-automation-service.php:400
+msgid "Automated snapshot failed: %s"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:168
+msgid "Automated snapshots run through WP-Cron. Choose one or more frequencies; scheduling depends on site traffic or a real server cron job."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:305
+msgid "Automatic"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:71
+msgid "Available Snapshots"
+msgstr ""
+
+#: templates/partials/sidebar.php:15
+msgid "Before you reset"
+msgstr ""
+
+#: templates/partials/tab-help.php:201
+msgid "Beginner FAQ"
+msgstr ""
+
+#: includes/rest/class-collections-controller.php:151
+msgid "Bulk deleting collections failed"
+msgstr ""
+
+#: includes/rest/class-custom-reset-controller.php:154
+msgid "Bulk deleting custom resets failed"
+msgstr ""
+
+#: templates/partials/tab-help.php:271
+msgid "Cache"
+msgstr ""
+
+#. %s: error message.
+#: includes/models/class-tools-runner.php:488
+msgid "Cache purge finished with a warning: %s"
+msgstr ""
+
+#. %s: HTTP status code.
+#: includes/admin/class-admin-page.php:221
+msgid "Cancel"
+msgstr ""
+
+#: templates/partials/tab-help.php:60
+msgid "Check the result and restore if needed"
+msgstr ""
+
+#: templates/admin-page.php:78
+msgid "Choose a section"
+msgstr ""
+
+#: templates/partials/tab-help.php:175 templates/partials/tab-help.php:181 templates/partials/tab-help.php:188
+msgid "Choose it when:"
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:128
+msgid "Choose what happens to each plugin after the reset. Mila WP Reset itself is always protected."
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:20
+msgid "Choose what happens to each theme after the reset:"
+msgstr ""
+
+#: templates/partials/tab-help.php:46
+msgid "Choose what you want to do"
+msgstr ""
+
+#: templates/partials/tab-tools.php:18
+msgid "Clean"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:80
+msgid "Clean 'wp-content' folder"
+msgstr ""
+
+#: templates/partials/tab-collections.php:111
+msgid "Clear form"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:381
+msgid "Clear local storage"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:373
+msgid "Clears WordPress authentication cookies and logs you out of this browser."
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:382
+msgid "Clears the HTML5 local storage of the current browser origin. This action runs entirely in your browser."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:223 templates/admin-page.php:131
+msgid "Close"
+msgstr ""
+
+#: templates/partials/tab-collections.php:35
+msgid "Collection Builder"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:271
+msgid "Collection deleted."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:270
+msgid "Collection finished."
+msgstr ""
+
+#: templates/partials/tab-collections.php:98
+msgid "Collection name"
+msgstr ""
+
+#: includes/services/class-collections-service.php:238 includes/services/class-collections-service.php:334
+msgid "Collection not found."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:268
+msgid "Collection saved."
+msgstr ""
+
+#. 1: tool title, 2: error message.
+#: includes/services/class-collections-service.php:359
+msgid "Collection stopped at \"%1$s\": %2$s"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:295 includes/services/class-common-service.php:163 templates/admin-page.php:30 templates/admin-page.php:69
+#: templates/partials/reset/custom-reset.php:317 templates/partials/tab-help.php:130 templates/partials/tab-settings.php:120
+msgid "Collections"
+msgstr ""
+
+#: templates/partials/tab-settings.php:44
+msgid "Collections with one-click runs and automatic schedules"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:134
+msgid "Comments management tools"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:139
+msgid "Compare to current"
+msgstr ""
+
+#. 1: snapshot WordPress version, 2: current WordPress version.
+#: includes/admin/class-admin-page.php:254
+msgid "Comparing snapshot with the current database…"
+msgstr ""
+
+#. %s: reset type.
+#: includes/services/class-full-reset-service.php:456
+msgid "Completed a %s reset."
+msgstr ""
+
+#: includes/services/class-common-service.php:106
+msgid "Configuration"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:235
+msgid "Configuration name"
+msgstr ""
+
+#. %s: HTTP status code.
+#: includes/admin/class-admin-page.php:222
+msgid "Confirm"
+msgstr ""
+
+#: templates/partials/tab-help.php:146
+msgid "Control how the plugin behaves: show or hide help banners, remember the last opened tab, review recent activity and see how much plugin data is stored."
+msgstr ""
+
+#. %s: database table name.
+#: includes/models/class-snapshot-repository.php:279
+msgid "Could not copy rows for %s."
+msgstr ""
+
+#. %s: database table name.
+#: includes/models/class-snapshot-repository.php:259
+msgid "Could not copy table schema for %s."
+msgstr ""
+
+#. %s: database table name.
+#: includes/models/class-full-reset-runner.php:364
+msgid "Could not create backup table for %s."
+msgstr ""
+
+#. %s: file name.
+#: includes/models/class-filesystem-helper.php:120 includes/models/class-filesystem-helper.php:188
+msgid "Could not delete file: %s"
+msgstr ""
+
+#: includes/services/class-full-reset-service.php:248
+msgid "Could not export the current administrator account."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:282
+msgid "Could not load system information."
+msgstr ""
+
+#. %s: directory path.
+#: includes/models/class-filesystem-helper.php:102
+msgid "Could not read directory: %s"
+msgstr ""
+
+#. %s: database table name.
+#: includes/models/class-snapshot-repository.php:592
+msgid "Could not read table %s."
+msgstr ""
+
+#: includes/models/class-tools-runner.php:374
+msgid "Could not read the mu-plugins directory."
+msgstr ""
+
+#. %s: database table name.
+#: includes/models/class-sql-dumper.php:71
+msgid "Could not read the schema of %s."
+msgstr ""
+
+#: includes/models/class-tools-runner.php:332
+msgid "Could not read the wp-content directory."
+msgstr ""
+
+#. %s: directory name.
+#: includes/models/class-filesystem-helper.php:165
+msgid "Could not remove directory: %s"
+msgstr ""
+
+#. %s: database table name.
+#: includes/models/class-snapshot-repository.php:509
+msgid "Could not restore rows for %s."
+msgstr ""
+
+#. %s: database table name.
+#: includes/models/class-snapshot-repository.php:491
+msgid "Could not restore table %s."
+msgstr ""
+
+#. %s: error message.
+#: includes/services/class-automation-service.php:263
+msgid "Could not schedule automated snapshots: %s"
+msgstr ""
+
+#. %s: collection name.
+#: includes/services/class-collections-service.php:218
+msgid "Created collection \"%s\"."
+msgstr ""
+
+#. %s: snapshot name.
+#: includes/models/class-snapshot-repository.php:318
+msgid "Created snapshot \"%s\"."
+msgstr ""
+
+#: includes/rest/class-collections-controller.php:115
+msgid "Creating collection failed"
+msgstr ""
+
+#: templates/partials/reset/full-reset.php:41 templates/partials/reset/site-reset.php:41
+msgid "Current administrator:"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:324
+msgid "Current only"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:316
+msgid "Current rows"
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:26 templates/partials/tab-help.php:90 templates/partials/tab-help.php:186
+msgid "Custom Reset"
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:32
+msgid "Custom Reset gives you full control over what happens after the database reset. Keep entire areas exactly as they are, or choose an action for each theme, plugin, user and site setting."
+msgstr ""
+
+#: templates/partials/reset/site-reset.php:33
+msgid "Custom database tables (tables using the WordPress table prefix)"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:240
+msgid "Custom reset deleted."
+msgstr ""
+
+#: includes/services/class-custom-reset-service.php:166 includes/services/class-custom-reset-service.php:234
+msgid "Custom reset not found."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:239
+msgid "Custom reset saved."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:294 templates/admin-page.php:65 templates/partials/reset/custom-reset.php:313
+msgid "Custom resets"
+msgstr ""
+
+#: templates/partials/tab-help.php:291
+msgid "Custom table"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:400
+msgid "Custom tables management tools"
+msgstr ""
+
+#: includes/services/class-collections-service.php:89
+msgid "Daily"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:321
+msgid "Data changed"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:322
+msgid "Data identical"
+msgstr ""
+
+#: templates/partials/reset/site-reset.php:20 templates/partials/tab-collections.php:67 templates/partials/tab-help.php:255 templates/partials/tab-tools.php:82
+msgid "Database"
+msgstr ""
+
+#: templates/partials/reset/full-reset.php:20
+msgid "Database + files"
+msgstr ""
+
+#: includes/services/class-common-service.php:63
+msgid "Database server"
+msgstr ""
+
+#: templates/partials/tab-settings.php:42
+msgid "Database snapshots: create, restore, download, compare and schedule"
+msgstr ""
+
+#: templates/partials/reset/full-reset.php:44 templates/partials/reset/site-reset.php:45
+msgid "Database tables that do not use the WordPress table prefix"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:274
+msgid "Day of the week (at midnight)"
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:53 templates/partials/reset/custom-reset.php:135
+msgid "Deactivate"
+msgstr ""
+
+#. %s: theme name.
+#. %s: plugin name.
+#: templates/partials/reset/custom-reset.php:95 templates/partials/reset/custom-reset.php:180
+msgid "Deactivate %s"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:73
+msgid "Deactivates and deletes every installed plugin except Mila WP Reset, which stays installed and active."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:225 templates/partials/reset/custom-reset.php:54 templates/partials/reset/custom-reset.php:136 templates/partials/reset/saved-resets.php:56
+#: templates/partials/tab-collections.php:165 templates/partials/tab-snapshots.php:151 templates/partials/tab-tools.php:19
+msgid "Delete"
+msgstr ""
+
+#. %s: theme name.
+#. %s: plugin name.
+#: templates/partials/reset/custom-reset.php:107 templates/partials/reset/custom-reset.php:192
+msgid "Delete %s"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:109
+msgid "Delete '.htaccess' file"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:97
+msgid "Delete MU plugins"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:180
+msgid "Delete all comments"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:72
+msgid "Delete all plugins"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:63
+msgid "Delete all themes"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:354
+msgid "Delete all users"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:256 includes/services/class-tools-catalog.php:302
+msgid "Delete auto-drafts"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:324
+msgid "Delete categories"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:276
+msgid "Delete collection"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:372
+msgid "Delete cookies"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:241
+msgid "Delete custom reset"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:248 includes/services/class-tools-catalog.php:294
+msgid "Delete drafts"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:117
+msgid "Delete drop-in plugins"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:240
+msgid "Delete media"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:202
+msgid "Delete navigation menus"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:278
+msgid "Delete pages"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:140
+msgid "Delete pending comments"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:164
+msgid "Delete pingbacks"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:232
+msgid "Delete posts"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:286
+msgid "Delete revisions"
+msgstr ""
+
+#: templates/partials/reset/saved-resets.php:27 templates/partials/tab-collections.php:131 templates/partials/tab-snapshots.php:79
+msgid "Delete selected"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:258
+msgid "Delete selected items"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:391
+msgid "Delete session data"
+msgstr ""
+
+#. 1: snapshot WordPress version, 2: current WordPress version.
+#: includes/admin/class-admin-page.php:252
+msgid "Delete snapshot"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:148
+msgid "Delete spam comments"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:332
+msgid "Delete tags"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:259
+msgid "Delete the selected items? This cannot be undone."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:277
+msgid "Delete this collection? Its schedule will be removed too. This cannot be undone."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:242
+msgid "Delete this saved custom reset? This cannot be undone."
+msgstr ""
+
+#. 1: snapshot WordPress version, 2: current WordPress version.
+#: includes/admin/class-admin-page.php:253
+msgid "Delete this snapshot and its copied tables? This cannot be undone."
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:172
+msgid "Delete trackbacks"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:218
+msgid "Delete transients"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:156
+msgid "Delete trashed comments"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:210
+msgid "Delete widgets"
+msgstr ""
+
+#. %s: collection name.
+#: includes/services/class-collections-service.php:254
+msgid "Deleted collection \"%s\"."
+msgstr ""
+
+#. %s: custom reset name.
+#: includes/services/class-custom-reset-service.php:181
+msgid "Deleted custom reset \"%s\"."
+msgstr ""
+
+#. %s: snapshot name.
+#: includes/models/class-snapshot-repository.php:381
+msgid "Deleted snapshot \"%s\"."
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:303
+msgid "Deletes all auto-draft pages created by the editor."
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:257
+msgid "Deletes all auto-draft posts created by the editor."
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:325
+msgid "Deletes all categories except the default category. Posts are kept and moved to the default category."
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:149
+msgid "Deletes all comments marked as spam."
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:494
+msgid "Deletes all installed themes."
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:241
+msgid "Deletes all media library items from the database together with their files in the uploads folder."
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:279
+msgid "Deletes all pages in every status: published, draft, pending, private, scheduled and trashed."
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:295
+msgid "Deletes all pages that have the draft status."
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:165
+msgid "Deletes all pingbacks. Pingbacks notify other sites when you link to their articles."
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:233
+msgid "Deletes all posts in every status: published, draft, pending, private, scheduled and trashed."
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:249
+msgid "Deletes all posts that have the draft status."
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:219
+msgid "Deletes all regular and network transients stored in the options table."
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:333
+msgid "Deletes all tags and removes them from posts. Posts themselves are kept."
+msgstr ""
+
+#. 1: active theme name, 2: parent theme name.
+#: includes/services/class-tools-catalog.php:502
+msgid "Deletes all themes except the active theme %1$s and its parent theme %2$s."
+msgstr ""
+
+#. %s: active theme name.
+#: includes/services/class-tools-catalog.php:511
+msgid "Deletes all themes except the active theme %s. Collections always keep the active theme."
+msgstr ""
+
+#. %s: active theme name.
+#: includes/services/class-tools-catalog.php:518
+msgid "Deletes all themes except the active theme %s. Uncheck \"Keep active theme\" to delete it as well."
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:173
+msgid "Deletes all trackbacks. Trackbacks work similarly to pingbacks but use a different notification mechanism."
+msgstr ""
+
+#. %s: current administrator email wrapped in code tags.
+#: includes/services/class-tools-catalog.php:357
+msgid "Deletes all users except Administrator accounts and the current administrator %s. Content owned by deleted users is reassigned to the current administrator."
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:141
+msgid "Deletes comments that are waiting for moderation."
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:118
+msgid "Deletes drop-in files from wp-content such as advanced-cache.php, db.php, object-cache.php or maintenance.php. Drop-ins replace WordPress functionality and cannot be managed from the Plugins screen."
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:181
+msgid "Deletes every comment regardless of status, including related comment meta."
+msgstr ""
+
+#. %s: uploads directory path wrapped in code tags.
+#: includes/services/class-tools-catalog.php:54
+msgid "Deletes every file and folder inside %s (images, videos, documents, subfolders…) together with attachment records. The uploads folder itself stays in place."
+msgstr ""
+
+#. %s: mu-plugins directory path wrapped in code tags.
+#: includes/services/class-tools-catalog.php:100
+msgid "Deletes every must-use plugin inside %s. Must-use plugins cannot be deactivated from the dashboard, so removing their files is the only way to disable them."
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:203
+msgid "Deletes every navigation menu and its menu items."
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:287
+msgid "Deletes every stored revision of posts and pages."
+msgstr ""
+
+#. 1: wp-content directory path wrapped in code tags, 2: index.php, 3-6: preserved folder names.
+#: includes/services/class-tools-catalog.php:83
+msgid "Deletes files and folders inside %1$s except %2$s and the %3$s, %4$s, %5$s and %6$s folders."
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:110
+msgid "Deletes the .htaccess file from the WordPress root. This Apache configuration file is used for permalinks, redirects and caching rules; WordPress can regenerate the default rules afterwards."
+msgstr ""
+
+#: includes/rest/class-collections-controller.php:133
+msgid "Deleting collection failed"
+msgstr ""
+
+#: includes/rest/class-custom-reset-controller.php:136
+msgid "Deleting custom reset failed"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:392
+msgid "Destroys the active PHP session, removing server-side session data."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:311
+msgid "Different tables"
+msgstr ""
+
+#: includes/services/class-common-service.php:110 includes/services/class-common-service.php:114 includes/services/class-common-service.php:118
+msgid "Disabled"
+msgstr ""
+
+#: templates/partials/tab-collections.php:27 templates/partials/tab-reset.php:20 templates/partials/tab-snapshots.php:43 templates/partials/tab-tools.php:37
+msgid "Dismiss hint"
+msgstr ""
+
+#: templates/partials/tab-settings.php:54
+msgid "Displays a short explanatory banner at the top of each tab. You can also dismiss individual banners."
+msgstr ""
+
+#: templates/partials/tab-help.php:235
+msgid "Does it work on WordPress multisite?"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:147
+msgid "Download"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:414
+msgid "Drop custom tables"
+msgstr ""
+
+#: templates/partials/tab-help.php:287
+msgid "Drop-in"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:415
+msgid "Drops custom tables created by themes or plugins. Only tables with the WordPress table prefix that are not WordPress core tables are affected."
+msgstr ""
+
+#: templates/partials/tab-help.php:224
+msgid "Each countable tool shows how many items it found. If the number is 0 there is nothing to clean, so the button is hidden and “Nothing to clean” is shown instead. Ticking or unticking “Keep active theme” recalculates the themes count."
+msgstr ""
+
+#: templates/partials/tab-help.php:119
+msgid "Each tool shows a count of the items it will affect before you run it."
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:51
+msgid "Empty 'uploads' folder"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:406
+msgid "Empty custom tables"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:264 includes/services/class-tools-catalog.php:310
+msgid "Empty trash"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:173
+msgid "Enable automated snapshots"
+msgstr ""
+
+#: includes/services/class-common-service.php:110 includes/services/class-common-service.php:114 includes/services/class-common-service.php:118
+msgid "Enabled"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:272
+msgid "Enter a collection name."
+msgstr ""
+
+#: templates/partials/tab-settings.php:19
+msgid "Error"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:270
+msgid "Every"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:215
+msgid "Every day"
+msgstr ""
+
+#: templates/partials/tab-help.php:54
+msgid "Every destructive action asks you to confirm. Site, Full and Custom resets also require you to type the word RESET in the confirmation field before the Reset button works."
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:183
+msgid "Every hour"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:291
+msgid "Every month"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:261
+msgid "Every week"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:325
+msgid "Everything matches."
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:76
+msgid "Expand a snapshot to see its tables and available actions."
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:45
+msgid "File management tools"
+msgstr ""
+
+#: templates/partials/tab-collections.php:66 templates/partials/tab-tools.php:78
+msgid "Files"
+msgstr ""
+
+#: templates/partials/reset/site-reset.php:43
+msgid "Files, uploads, themes, plugins and must-use plugins"
+msgstr ""
+
+#: includes/services/class-common-service.php:131
+msgid "Filesystem permissions"
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:27
+msgid "Fine control"
+msgstr ""
+
+#. %s: comma separated list of supported cache plugins.
+#: includes/services/class-tools-catalog.php:551
+msgid "Flushes the WordPress object cache and purges caches from supported caching plugins: %s."
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:23
+msgid "Friday"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:200
+msgid "From"
+msgstr ""
+
+#: templates/partials/reset/full-reset.php:19 templates/partials/tab-help.php:89 templates/partials/tab-help.php:178
+msgid "Full Reset"
+msgstr ""
+
+#. 1: cleanup task, 2: error message.
+#: includes/services/class-full-reset-service.php:514
+msgid "Full Reset cleanup warning (%1$s): %2$s"
+msgstr ""
+
+#. %s: error message.
+#: includes/services/class-full-reset-service.php:531
+msgid "Full Reset cleanup warning (htaccess-files): %s"
+msgstr ""
+
+#: templates/partials/reset/full-reset.php:25
+msgid "Full Reset wipes all database data and site files, giving you a clean WordPress installation. Everything is removed except the items listed below."
+msgstr ""
+
+#: includes/rest/class-full-reset-controller.php:59
+msgid "Full reset failed"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:55
+msgid "Give the snapshot a meaningful name, such as the change you are about to make. You can restore, download or compare it at any time."
+msgstr ""
+
+#: templates/partials/tab-help.php:137
+msgid "Go to Collections"
+msgstr ""
+
+#: templates/partials/tab-help.php:93
+msgid "Go to Reset"
+msgstr ""
+
+#: templates/partials/tab-help.php:148
+msgid "Go to Settings"
+msgstr ""
+
+#: templates/partials/tab-help.php:108
+msgid "Go to Snapshots"
+msgstr ""
+
+#: templates/partials/tab-help.php:123
+msgid "Go to Tools"
+msgstr ""
+
+#: templates/admin-page.php:38 templates/partials/tab-help.php:155
+msgid "Help"
+msgstr ""
+
+#: includes/services/class-common-service.php:125
+msgid "Home URL"
+msgstr ""
+
+#: templates/partials/tab-help.php:215
+msgid "How do I undo a reset or a tool?"
+msgstr ""
+
+#: templates/partials/tab-help.php:306
+msgid "I have a recent full backup of both the database and the site files."
+msgstr ""
+
+#: templates/partials/tab-help.php:310
+msgid "I know that Full Reset removes all themes and other plugins from the site."
+msgstr ""
+
+#: templates/partials/tab-help.php:308
+msgid "I tested the action on a staging copy first, or I am sure I can restore the site."
+msgstr ""
+
+#: templates/partials/tab-help.php:307
+msgid "I took a snapshot and downloaded the SQL file if I may need it later."
+msgstr ""
+
+#: templates/partials/tab-help.php:309
+msgid "I understand the difference between Site Reset, Full Reset and Custom Reset."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:310
+msgid "Identical tables"
+msgstr ""
+
+#: templates/partials/tab-help.php:311
+msgid "If I plan to use Full Reset, I have copies of any theme or plugin I will need again."
+msgstr ""
+
+#: templates/partials/tab-settings.php:16
+msgid "Info"
+msgstr ""
+
+#: templates/partials/sidebar.php:65
+msgid "Inspect server, WordPress, permissions and plugin details - useful when reporting an issue or checking whether files are writable."
+msgstr ""
+
+#: includes/services/class-collections-service.php:197
+msgid "Invalid collection schedule."
+msgstr ""
+
+#: templates/partials/tab-help.php:231
+msgid "Is it safe to use this plugin on a live website?"
+msgstr ""
+
+#: templates/partials/tab-help.php:208
+msgid "It depends on the action. Site Reset keeps uploads, themes and plugins - it only rebuilds the database. Full Reset deletes uploaded files, themes and all plugins except Mila WP Reset. Custom Reset lets you choose what happens to each theme and plugin. Tools change only what their description says, so read the description before clicking."
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:224
+msgid "Keep"
+msgstr ""
+
+#. %s: user email.
+#: templates/partials/reset/custom-reset.php:252
+msgid "Keep %s"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:291 templates/partials/reset/custom-reset.php:301
+msgid "Keep Mila WP Reset data"
+msgstr ""
+
+#: templates/partials/tab-tools.php:91
+msgid "Keep active theme"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:287 templates/partials/reset/custom-reset.php:209
+msgid "Keep all users as they are"
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:270
+msgid "Keep current site info"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:285 templates/partials/reset/custom-reset.php:123
+msgid "Keep plugins as they are"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:289
+msgid "Keep site info as it is"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:283 templates/partials/reset/custom-reset.php:41
+msgid "Keep themes as they are"
+msgstr ""
+
+#: templates/partials/reset/full-reset.php:39 templates/partials/reset/site-reset.php:39
+msgid "Kept"
+msgstr ""
+
+#: templates/partials/tab-collections.php:137
+msgid "Loading collections…"
+msgstr ""
+
+#: templates/partials/reset/saved-resets.php:33
+msgid "Loading saved custom resets…"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:91
+msgid "Loading snapshots…"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:280
+msgid "Loading system information…"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:366
+msgid "Local data management tools"
+msgstr ""
+
+#: templates/partials/tab-help.php:283
+msgid "MU plugin"
+msgstr ""
+
+#: templates/partials/reset/full-reset.php:35
+msgid "MU plugins, drop-ins, extra wp-content files and the .htaccess file"
+msgstr ""
+
+#: templates/partials/sidebar.php:18
+msgid "Make sure you have a full backup of files and database."
+msgstr ""
+
+#: templates/partials/sidebar.php:42
+msgid "Manage plugins"
+msgstr ""
+
+#: templates/partials/sidebar.php:47
+msgid "Manage themes"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:306
+msgid "Manual"
+msgstr ""
+
+#: includes/services/class-common-service.php:71
+msgid "Max execution time"
+msgstr ""
+
+#: includes/services/class-common-service.php:75
+msgid "Memory limit"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:42 includes/admin/class-admin-menu.php:43
+msgid "Mila Reset"
+msgstr ""
+
+#: includes/services/class-common-service.php:148 templates/admin-page.php:49
+msgid "Mila WP Reset"
+msgstr ""
+
+#: templates/partials/tab-settings.php:25
+msgid "Mila WP Reset Settings"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:292
+msgid "Mila WP Reset data to keep:"
+msgstr ""
+
+#: templates/partials/reset/site-reset.php:35
+msgid "Mila WP Reset data: snapshots and plugin options"
+msgstr ""
+
+#: templates/partials/reset/full-reset.php:43
+msgid "Mila WP Reset plugin files, activation and stored data"
+msgstr ""
+
+#: templates/admin-page.php:88
+msgid "Mila WP Reset sections"
+msgstr ""
+
+#: templates/partials/tab-settings.php:108
+msgid "Mila WP Reset stores its data in prefixed WordPress options and keeps each snapshot in separate database tables. Removing the plugin through the Plugins screen deletes all of this plugin data, including snapshot tables."
+msgstr ""
+
+#: includes/services/class-full-reset-service.php:213
+msgid "Mila WP Reset supports single-site installations only."
+msgstr ""
+
+#. %s: plugin version.
+#: templates/partials/tab-settings.php:35
+msgid "Mila WP Reset v%s - a clean, self-contained toolkit for resetting, snapshotting and maintaining WordPress."
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:19
+msgid "Monday"
+msgstr ""
+
+#: includes/services/class-collections-service.php:91
+msgid "Monthly"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:61
+msgid "More than 20 users were found, so only administrators are listed."
+msgstr ""
+
+#. %s: HTTP status code.
+#: includes/admin/class-admin-page.php:217
+msgid "Network request failed. Check your connection and try again."
+msgstr ""
+
+#: templates/partials/tab-help.php:19
+msgid "New to Mila WP Reset? Start here"
+msgstr ""
+
+#: includes/services/class-common-service.php:135 includes/services/class-common-service.php:139 includes/services/class-common-service.php:143
+msgid "No"
+msgstr ""
+
+#: templates/partials/tab-settings.php:83
+msgid "No activity recorded yet. Snapshots, resets, tools and schedule changes will appear here."
+msgstr ""
+
+#: templates/partials/tab-collections.php:140
+msgid "No collections found. Build your first collection above."
+msgstr ""
+
+#: includes/services/class-collections-service.php:272
+msgid "No collections selected."
+msgstr ""
+
+#: includes/models/class-snapshot-repository.php:234
+msgid "No database tables were found for the WordPress prefix."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:315
+msgid "No differences found."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:314
+msgid "No identical tables."
+msgstr ""
+
+#: includes/models/class-tools-runner.php:965 includes/services/class-full-reset-service.php:234
+msgid "No logged-in administrator found."
+msgstr ""
+
+#: includes/services/class-collections-service.php:290
+msgid "No matching collections were found."
+msgstr ""
+
+#: includes/services/class-custom-reset-service.php:217
+msgid "No matching custom resets were found."
+msgstr ""
+
+#: includes/services/class-snapshot-service.php:92
+msgid "No matching snapshots were found."
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:142
+msgid "No plugins found."
+msgstr ""
+
+#: includes/services/class-custom-reset-service.php:199
+msgid "No saved custom resets selected."
+msgstr ""
+
+#: templates/partials/reset/saved-resets.php:36
+msgid "No saved custom resets yet. Configure a Custom Reset above and click “Save custom reset”."
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:94
+msgid "No snapshots found. Take your first snapshot above."
+msgstr ""
+
+#: includes/services/class-snapshot-service.php:74
+msgid "No snapshots selected."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:312
+msgid "No tables exist only in the current database."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:313
+msgid "No tables exist only in the snapshot."
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:60
+msgid "No themes found."
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:230
+msgid "No users found."
+msgstr ""
+
+#: templates/partials/tab-help.php:236
+msgid "No. Mila WP Reset is designed for single-site installations and refuses full resets on multisite networks."
+msgstr ""
+
+#: templates/partials/tab-tools.php:105
+msgid "Nothing to clean"
+msgstr ""
+
+#: includes/services/class-collections-service.php:88
+msgid "On demand"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:300
+msgid "On the 1st day of each month at midnight"
+msgstr ""
+
+#: includes/services/class-automation-service.php:63
+msgid "Once every 30 days (Mila WP Reset)"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:85
+msgid "One of these snapshots contains more than 10 tables. Snapshots can use a considerable amount of database storage, so review and delete the ones you no longer need."
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:196
+msgid "Only between specific hours"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:308
+msgid "Only in current database"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:309
+msgid "Only in snapshot"
+msgstr ""
+
+#: templates/partials/sidebar.php:23 templates/partials/tab-help.php:39
+msgid "Open Snapshots"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:86
+msgid "Open panel"
+msgstr ""
+
+#: templates/partials/tab-help.php:36
+msgid "Open the Snapshots tab, give the snapshot a clear name like “Before testing” and click Take Snapshot. A snapshot saves a copy of your database so you can go back to that moment if something goes wrong."
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:188
+msgid "Options management tools"
+msgstr ""
+
+#: includes/services/class-common-service.php:59
+msgid "PHP version"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:272
+msgid "Pages management tools"
+msgstr ""
+
+#: templates/partials/reset/site-reset.php:32
+msgid "Pages, posts, media and comments"
+msgstr ""
+
+#: includes/services/class-common-service.php:92
+msgid "Parent theme"
+msgstr ""
+
+#: includes/services/class-common-service.php:100
+msgid "Permalink structure"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:311
+msgid "Permanently deletes all pages currently in the Trash."
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:265
+msgid "Permanently deletes all posts currently in the Trash."
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:157
+msgid "Permanently deletes comments that are sitting in the Trash."
+msgstr ""
+
+#: templates/partials/tab-collections.php:42
+msgid "Pick the tools to include in this collection. “Clear local storage” is browser-only and cannot be scheduled."
+msgstr ""
+
+#: includes/services/class-common-service.php:101
+msgid "Plain"
+msgstr ""
+
+#. %s: HTTP status code.
+#: includes/admin/class-admin-page.php:220
+msgid "Please confirm"
+msgstr ""
+
+#: includes/services/class-collections-service.php:159
+msgid "Please enter a collection name."
+msgstr ""
+
+#: includes/services/class-custom-reset-service.php:123
+msgid "Please enter a name for the custom reset."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:238
+msgid "Please enter a name."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:244 includes/models/class-snapshot-repository.php:224
+msgid "Please enter a snapshot name."
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:133
+msgid "Plugin"
+msgstr ""
+
+#: templates/partials/tab-settings.php:104
+msgid "Plugin Data"
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:321
+msgid "Plugin settings, install date and activity log"
+msgstr ""
+
+#: includes/services/class-common-service.php:151
+msgid "Plugin version"
+msgstr ""
+
+#: includes/services/class-common-service.php:138
+msgid "Plugins directory writable"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:286
+msgid "Plugins:"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:226
+msgid "Posts management tools"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:256
+msgid "Preparing SQL export…"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:216
+msgid "Processing…"
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:157 templates/partials/reset/custom-reset.php:241
+msgid "Protected"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:125
+msgid "Purge cache"
+msgstr ""
+
+#: templates/partials/sidebar.php:31
+msgid "Quick links"
+msgstr ""
+
+#: templates/partials/tab-help.php:27
+msgid "Quick start in 4 steps"
+msgstr ""
+
+#. 1: tool title, 2: number of affected items.
+#: includes/services/class-tools-service.php:89
+msgid "Ran \"%1$s\" - affected items: %2$d."
+msgstr ""
+
+#. 1: collection name, 2: number of tools.
+#: includes/services/class-collections-service.php:376
+msgid "Ran collection \"%1$s\" (%2$d tools)."
+msgstr ""
+
+#: templates/partials/tab-help.php:53
+msgid "Read the confirmation and type RESET when asked"
+msgstr ""
+
+#: templates/partials/tab-help.php:173
+msgid "Rebuilds the database like a fresh WordPress installation while keeping all administrator accounts, files, uploads, themes, plugins and basic site settings."
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:195
+msgid "Rebuilds the options table with WordPress defaults. Site title, URLs, admin email, timezone, language, the active theme and active plugins are restored afterwards, and Mila WP Reset data is kept."
+msgstr ""
+
+#: templates/partials/tab-settings.php:78
+msgid "Recent Activity"
+msgstr ""
+
+#: includes/models/class-filesystem-helper.php:156
+msgid "Refusing to remove a protected WordPress root directory."
+msgstr ""
+
+#: templates/partials/tab-settings.php:60
+msgid "Remember the last opened tab"
+msgstr ""
+
+#: templates/partials/reset/full-reset.php:30 templates/partials/reset/site-reset.php:30
+msgid "Removed"
+msgstr ""
+
+#: templates/partials/tab-help.php:179
+msgid "Removes all database data and site files. Only administrator accounts, Mila WP Reset (files and data) and database tables that do not use the WordPress prefix are kept."
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:211
+msgid "Removes all widget instances and clears every sidebar and widget area."
+msgstr ""
+
+#: templates/partials/tab-help.php:174
+msgid "Removes:"
+msgstr ""
+
+#: templates/partials/tab-help.php:240
+msgid "Removing Mila WP Reset through the Plugins screen deletes its options, per-user preferences, scheduled events and every snapshot table. This cannot be undone, so download any snapshot you want to keep first."
+msgstr ""
+
+#. %s: HTTP status code.
+#: includes/admin/class-admin-page.php:219
+msgid "Request failed (%s)."
+msgstr ""
+
+#: templates/admin-page.php:18 templates/partials/reset/custom-reset.php:347 templates/partials/reset/full-reset.php:59 templates/partials/reset/site-reset.php:60
+#: templates/partials/tab-help.php:84 templates/partials/tab-tools.php:20
+msgid "Reset"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:194
+msgid "Reset all options"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:233
+msgid "Reset completed. Reloading…"
+msgstr ""
+
+#. 1: error message, 2: backup table prefix.
+#: includes/services/class-full-reset-service.php:430
+msgid "Reset failed: %1$s. Backup tables with the %2$s prefix were kept for manual recovery."
+msgstr ""
+
+#. %s: error message.
+#: includes/services/class-full-reset-service.php:440
+msgid "Reset failed: %s"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:231
+msgid "Reset now"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:346
+msgid "Reset user roles"
+msgstr ""
+
+#: templates/admin-page.php:52
+msgid "Reset, snapshot and clean your WordPress site from one safe control panel."
+msgstr ""
+
+#: templates/partials/tab-help.php:68
+msgid "Resets and tools are permanent and there is no undo button. Snapshots protect database data only - always keep a separate full backup of your files as well."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:232
+msgid "Resetting your site. Please wait…"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:307 templates/partials/tab-snapshots.php:143
+msgid "Restore"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:248
+msgid "Restore snapshot"
+msgstr ""
+
+#: templates/partials/tab-help.php:216
+msgid "Restore the snapshot you took before the action. That brings your database tables back to the saved state. Files deleted by a tool or by Full Reset cannot be restored from a snapshot - for those you need a full backup from your hosting provider or backup plugin."
+msgstr ""
+
+#. 1: snapshot WordPress version, 2: current WordPress version.
+#: includes/admin/class-admin-page.php:249
+msgid "Restore this snapshot? The database tables will be replaced with the snapshot copy. This cannot be undone."
+msgstr ""
+
+#. %s: snapshot name.
+#: includes/models/class-snapshot-repository.php:547
+msgid "Restored snapshot \"%s\"."
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:347
+msgid "Restores the default WordPress roles and capabilities. Custom roles are removed; users who had only custom roles lose those roles. The Administrator role and its capabilities are kept unchanged."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:326
+msgid "Restoring snapshot. Reloading…"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:247
+msgid "Restoring snapshot…"
+msgstr ""
+
+#: templates/partials/reset/saved-resets.php:24
+msgid "Reuse a saved configuration with one click or remove the ones you no longer need."
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:223
+msgid "Roles"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:224 templates/partials/reset/saved-resets.php:52 templates/partials/tab-collections.php:161 templates/partials/tab-tools.php:58
+msgid "Run"
+msgstr ""
+
+#: templates/partials/tab-collections.php:128
+msgid "Run a collection immediately or delete collections you no longer need."
+msgstr ""
+
+#: templates/partials/tab-help.php:134
+msgid "Run a collection on demand, or schedule it daily, weekly or monthly."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:274
+msgid "Run collection"
+msgstr ""
+
+#: templates/partials/tab-collections.php:18
+msgid "Run daily"
+msgstr ""
+
+#: templates/partials/sidebar.php:19
+msgid "Run destructive actions on staging first when possible."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:275
+msgid "Run every tool in this collection now? This cannot be undone."
+msgstr ""
+
+#: templates/partials/tab-collections.php:20
+msgid "Run monthly (every 30 days)"
+msgstr ""
+
+#: templates/partials/tab-collections.php:17
+msgid "Run on demand"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:261
+msgid "Run this tool"
+msgstr ""
+
+#: templates/partials/tab-collections.php:19
+msgid "Run weekly"
+msgstr ""
+
+#: includes/rest/class-collections-controller.php:174
+msgid "Running collection failed"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:269
+msgid "Running collection…"
+msgstr ""
+
+#: includes/rest/class-custom-reset-controller.php:172
+msgid "Running custom reset failed"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:243
+msgid "Running custom reset…"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:263
+msgid "Running tool…"
+msgstr ""
+
+#: templates/partials/tab-help.php:301
+msgid "Safety checklist before you start"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:24
+msgid "Saturday"
+msgstr ""
+
+#: templates/partials/tab-collections.php:104
+msgid "Save"
+msgstr ""
+
+#: templates/partials/tab-collections.php:108
+msgid "Save and run"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:234 includes/admin/class-admin-page.php:237 templates/partials/reset/custom-reset.php:333
+msgid "Save custom reset"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:309
+msgid "Save schedule"
+msgstr ""
+
+#: templates/partials/tab-settings.php:68
+msgid "Save settings"
+msgstr ""
+
+#: templates/partials/tab-help.php:102
+msgid "Save, restore, download and compare copies of your database. You can also schedule automatic snapshots every hour, day, week or month."
+msgstr ""
+
+#: templates/partials/tab-collections.php:123
+msgid "Saved Collections"
+msgstr ""
+
+#: templates/partials/reset/saved-resets.php:19
+msgid "Saved Custom RESETs"
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:317
+msgid "Saved collections and their schedules"
+msgstr ""
+
+#. %s: custom reset name.
+#: includes/services/class-custom-reset-service.php:146
+msgid "Saved custom reset \"%s\"."
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:313
+msgid "Saved custom reset configurations"
+msgstr ""
+
+#: includes/services/class-common-service.php:159 templates/partials/tab-settings.php:116
+msgid "Saved custom resets"
+msgstr ""
+
+#: includes/rest/class-custom-reset-controller.php:118
+msgid "Saving custom reset failed"
+msgstr ""
+
+#: includes/rest/class-automation-controller.php:53
+msgid "Saving snapshot schedule failed"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:164
+msgid "Schedule Snapshots"
+msgstr ""
+
+#. %s: collection name.
+#: includes/services/class-automation-service.php:465
+msgid "Scheduled collection \"%s\" was skipped because its creator no longer has the required permissions."
+msgstr ""
+
+#. %s: error message.
+#: includes/services/class-automation-service.php:479
+msgid "Scheduled collection failed: %s"
+msgstr ""
+
+#: templates/partials/tab-help.php:228
+msgid "Schedules use WP-Cron, which only runs when someone visits your site. On a site with very little traffic, tasks can run late. For exact timing, set up a real server cron job that calls wp-cron.php every few minutes."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:319
+msgid "Schema changed"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:320
+msgid "Schema identical"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:260
+msgid "Select at least one item first."
+msgstr ""
+
+#: includes/services/class-collections-service.php:181
+msgid "Select at least one tool for the collection."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:273
+msgid "Select at least one tool."
+msgstr ""
+
+#: templates/partials/tab-collections.php:148
+msgid "Select collection"
+msgstr ""
+
+#: templates/partials/reset/saved-resets.php:43
+msgid "Select custom reset"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:102
+msgid "Select snapshot"
+msgstr ""
+
+#: includes/services/class-common-service.php:67
+msgid "Server OS"
+msgstr ""
+
+#: includes/services/class-common-service.php:52
+msgid "Server environment"
+msgstr ""
+
+#: includes/services/class-common-service.php:55
+msgid "Server software"
+msgstr ""
+
+#: templates/admin-page.php:34 templates/partials/tab-help.php:144
+msgid "Settings"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:296 templates/partials/reset/custom-reset.php:321
+msgid "Settings and visibility"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:279
+msgid "Settings saved."
+msgstr ""
+
+#: templates/partials/tab-settings.php:53
+msgid "Show contextual help banners"
+msgstr ""
+
+#: templates/partials/reset/saved-resets.php:58 templates/partials/tab-collections.php:167 templates/partials/tab-snapshots.php:114
+msgid "Show details"
+msgstr ""
+
+#: templates/partials/sidebar.php:37
+msgid "Site Health"
+msgstr ""
+
+#: templates/partials/reset/site-reset.php:19 templates/partials/tab-help.php:88 templates/partials/tab-help.php:172
+msgid "Site Reset"
+msgstr ""
+
+#: templates/partials/tab-help.php:220
+msgid "Site Reset and Full Reset keep every Administrator account, including the one you are logged in with. Custom Reset can keep all users or only the ones you tick, but Administrator accounts are always kept. The Delete all users tool removes every user except Administrator accounts and reassigns their content to your account."
+msgstr ""
+
+#: templates/partials/tab-help.php:193
+msgid "Site Reset and Full Reset remove Mila WP Reset snapshots and plugin options. If you may need a snapshot later, download its SQL file first or use Custom Reset and keep the plugin data."
+msgstr ""
+
+#: templates/partials/reset/site-reset.php:25
+msgid "Site Reset restores your database to a fresh WordPress installation while keeping your files and essential site settings. All of the following items are removed:"
+msgstr ""
+
+#: templates/partials/tab-settings.php:41
+msgid "Site Reset, Full Reset and Custom Reset with saved configurations"
+msgstr ""
+
+#: includes/services/class-common-service.php:121 templates/partials/reset/custom-reset.php:281
+msgid "Site URL"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:290
+msgid "Site info:"
+msgstr ""
+
+#: templates/admin-page.php:55
+msgid "Site overview"
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:277
+msgid "Site title"
+msgstr ""
+
+#: templates/partials/reset/site-reset.php:44
+msgid "Site title, tagline, URLs, admin email, timezone, language and date formats"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:237
+msgid "Skip these days"
+msgstr ""
+
+#: templates/partials/tab-help.php:267
+msgid "Snapshot"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:122
+msgid "Snapshot ID"
+msgstr ""
+
+#: includes/rest/class-snapshot-controller.php:196
+msgid "Snapshot bulk deletion failed"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:255
+msgid "Snapshot comparison"
+msgstr ""
+
+#: includes/rest/class-snapshot-controller.php:160
+msgid "Snapshot comparison failed"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:245
+msgid "Snapshot created."
+msgstr ""
+
+#: includes/rest/class-snapshot-controller.php:124
+msgid "Snapshot creation failed"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:246
+msgid "Snapshot deleted."
+msgstr ""
+
+#: includes/rest/class-snapshot-controller.php:178
+msgid "Snapshot deletion failed"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:257
+msgid "Snapshot downloaded."
+msgstr ""
+
+#: includes/models/class-snapshot-repository.php:459
+msgid "Snapshot metadata contains an invalid table entry."
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:57
+msgid "Snapshot name"
+msgstr ""
+
+#: includes/models/class-snapshot-repository.php:355 includes/models/class-snapshot-repository.php:429 includes/models/class-snapshot-repository.php:634 includes/models/class-snapshot-repository.php:750
+msgid "Snapshot not found."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:323
+msgid "Snapshot only"
+msgstr ""
+
+#: includes/rest/class-snapshot-controller.php:142
+msgid "Snapshot restore failed"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:317
+msgid "Snapshot rows"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:278
+msgid "Snapshot schedule saved."
+msgstr ""
+
+#. %s: database table name.
+#: includes/models/class-snapshot-repository.php:473
+msgid "Snapshot table for %s is missing."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:293 includes/services/class-common-service.php:155 templates/admin-page.php:22 templates/admin-page.php:61
+#: templates/partials/reset/custom-reset.php:309 templates/partials/tab-help.php:100 templates/partials/tab-settings.php:112
+msgid "Snapshots"
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:309
+msgid "Snapshots and automated snapshot schedules"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:226
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:228
+msgid "Starting at a specific time"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:224
+msgid "Starting at midnight"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:192
+msgid "Starting next hour"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:188 templates/partials/tab-snapshots.php:220
+msgid "Starting now"
+msgstr ""
+
+#. 1: weekday name, 2: time.
+#: templates/partials/tab-snapshots.php:29
+msgid "Starting now (every %1$s at %2$s)"
+msgstr ""
+
+#. %s: day number of the month, e.g. 20.
+#: templates/partials/tab-snapshots.php:35
+msgid "Starting now (every month on day %s at midnight)"
+msgstr ""
+
+#: templates/partials/tab-help.php:86
+msgid "Starts your website over with a clean database. Choose the level of reset you need:"
+msgstr ""
+
+#: templates/partials/tab-settings.php:17
+msgid "Success"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:25
+msgid "Sunday"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:281 templates/partials/sidebar.php:64
+msgid "System information"
+msgstr ""
+
+#: templates/partials/tab-help.php:259
+msgid "Table"
+msgstr ""
+
+#: templates/partials/tab-help.php:263
+msgid "Table prefix"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:134
+msgid "Tables"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:298 templates/partials/reset/custom-reset.php:285
+msgid "Tagline"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:61
+msgid "Take Snapshot"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:51
+msgid "Take a Snapshot"
+msgstr ""
+
+#: templates/partials/tab-reset.php:19
+msgid "Take a snapshot before running a reset so you can restore your database if something goes wrong. Site and Custom resets keep your files; Full Reset removes them as well."
+msgstr ""
+
+#: templates/partials/tab-help.php:35
+msgid "Take a snapshot first"
+msgstr ""
+
+#: templates/partials/sidebar.php:17
+msgid "Take a snapshot of your database."
+msgstr ""
+
+#: templates/partials/tab-help.php:105
+msgid "Take one before every reset or risky tool."
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:318
+msgid "Taxonomies management tools"
+msgstr ""
+
+#: templates/partials/tab-help.php:272
+msgid "Temporary stored data that helps pages load faster. Clearing the cache is safe; WordPress rebuilds it automatically."
+msgstr ""
+
+#: templates/partials/tab-help.php:276
+msgid "Temporary values stored in the options table with an expiry time, often used for API responses and cache."
+msgstr ""
+
+#: includes/models/class-tools-runner.php:413
+msgid "The .htaccess file does not exist."
+msgstr ""
+
+#: includes/models/class-tools-runner.php:417
+msgid "The .htaccess file is not writable."
+msgstr ""
+
+#: templates/partials/tab-help.php:212
+msgid "The database stores your posts, pages, comments, users, settings and options. Files are everything in the WordPress folder: core files, themes, plugins and images inside wp-content/uploads. Snapshots copy the database tables only; they never copy files."
+msgstr ""
+
+#: includes/admin/class-download-handler.php:36
+msgid "The download link expired. Reload the page and try again."
+msgstr ""
+
+#: templates/partials/tab-help.php:61
+msgid "The page reloads or the item counts refresh automatically. If the result is not what you expected, open Snapshots and restore the snapshot you created in step 1."
+msgstr ""
+
+#: templates/partials/tab-help.php:157
+msgid "The page you are reading now: a plain-language guide, answers to common questions, a glossary of technical terms and a safety checklist."
+msgstr ""
+
+#: templates/partials/tab-help.php:232
+msgid "The plugin only allows administrators to run its actions and asks for confirmation before every destructive step. Still, always keep a recent full backup and test resets on a staging copy first, especially Full Reset and file-related tools."
+msgstr ""
+
+#: templates/partials/tab-help.php:264
+msgid "The short beginning of every WordPress table name, usually wp_. Some hosts use a different prefix for security."
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:51
+msgid "Theme"
+msgstr ""
+
+#: includes/services/class-common-service.php:142
+msgid "Themes directory writable"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:284
+msgid "Themes:"
+msgstr ""
+
+#: templates/partials/reset/site-reset.php:52
+msgid "There is no undo. Type RESET below and confirm to continue."
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:339
+msgid "There is no undo. Type RESET below and confirm to run this custom reset."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:265
+msgid "This clears localStorage for this site in this browser."
+msgstr ""
+
+#: includes/services/class-collections-service.php:340
+msgid "This collection has no tools to run."
+msgstr ""
+
+#: templates/partials/tab-help.php:20
+msgid "This guide explains every part of the plugin in plain language. You do not need to know how to code to use it safely - just follow the steps and read each confirmation before you continue."
+msgstr ""
+
+#: templates/partials/reset/full-reset.php:51
+msgid "This is the most destructive reset. Your site will have no theme or other plugins afterwards. Type RESET below and confirm to continue."
+msgstr ""
+
+#: templates/partials/tab-tools.php:72
+msgid "This tool does not report a count."
+msgstr ""
+
+#: templates/partials/tab-tools.php:76
+msgid "This tool does not touch files."
+msgstr ""
+
+#: templates/partials/tab-tools.php:80
+msgid "This tool does not touch the database."
+msgstr ""
+
+#: templates/partials/tab-tools.php:80
+msgid "This tool may delete or change database data."
+msgstr ""
+
+#: templates/partials/tab-tools.php:76
+msgid "This tool may delete or change files."
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:22
+msgid "Thursday"
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:214
+msgid "Tick the users you want to retain after the reset:"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:232
+msgid "Time"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:297
+msgid "Title"
+msgstr ""
+
+#. %s: tool name or slug.
+#: includes/rest/class-tools-controller.php:160
+msgid "Tool \"%s\" failed"
+msgstr ""
+
+#: includes/rest/class-tools-controller.php:102 includes/rest/class-tools-controller.php:125
+msgid "Tool counting failed"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:264
+msgid "Tool finished."
+msgstr ""
+
+#: templates/admin-page.php:26 templates/partials/tab-collections.php:173 templates/partials/tab-help.php:115
+msgid "Tools"
+msgstr ""
+
+#: templates/partials/tab-tools.php:36
+msgid "Tools run immediately and cannot be undone. Each row shows how many items will be affected; tools with nothing to clean hide their action button."
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:130
+msgid "Total rows"
+msgstr ""
+
+#: templates/partials/tab-help.php:275
+msgid "Transients"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:407
+msgid "Truncates custom tables created by themes or plugins. Custom tables are tables with the WordPress table prefix that are not part of WordPress core."
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:20
+msgid "Tuesday"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:174
+msgid "Turn the automatic schedule on or off without losing your saved choices."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:227
+msgid "Type RESET in the confirmation field first."
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:343 templates/partials/reset/full-reset.php:55 templates/partials/reset/site-reset.php:56
+msgid "Type RESET to confirm"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:299
+msgid "URL"
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:124
+msgid "Uncheck to activate, deactivate or delete individual plugins after the reset."
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:42
+msgid "Uncheck to activate, deactivate or delete individual themes after the reset."
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:210
+msgid "Uncheck to choose exactly which users survive the reset. Administrator accounts and the current user are always kept."
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:302
+msgid "Uncheck to choose which Mila WP Reset data should survive the reset."
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:271
+msgid "Uncheck to set a new site title, tagline, URL or admin email during the reset."
+msgstr ""
+
+#. %s: comment filter slug.
+#: includes/models/class-tools-runner.php:550
+msgid "Unknown comment filter: %s"
+msgstr ""
+
+#: includes/services/class-full-reset-service.php:219
+msgid "Unknown reset type."
+msgstr ""
+
+#: includes/services/class-tools-service.php:32 includes/services/class-tools-service.php:79
+msgid "Unknown tool."
+msgstr ""
+
+#. %s: tool slug.
+#: includes/models/class-tools-counter.php:89 includes/models/class-tools-runner.php:181
+msgid "Unknown tool: %s"
+msgstr ""
+
+#: includes/services/class-automation-service.php:232
+msgid "Updated the automated snapshot schedule (disabled)."
+msgstr ""
+
+#: includes/services/class-automation-service.php:232
+msgid "Updated the automated snapshot schedule (enabled)."
+msgstr ""
+
+#: templates/partials/reset/full-reset.php:33
+msgid "Uploads and media files"
+msgstr ""
+
+#: includes/services/class-common-service.php:134
+msgid "Uploads directory writable"
+msgstr ""
+
+#: templates/partials/tab-help.php:47
+msgid "Use Reset to start the site over, Tools for one small cleanup task, or Collections to run several tools together. Each tab is explained below."
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:222
+msgid "User"
+msgstr ""
+
+#: includes/services/class-tools-catalog.php:340
+msgid "Users and roles management tools"
+msgstr ""
+
+#: templates/partials/reset/site-reset.php:34
+msgid "Users except administrator accounts"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:288
+msgid "Users to keep:"
+msgstr ""
+
+#: templates/partials/sidebar.php:68
+msgid "View system info"
+msgstr ""
+
+#: templates/partials/tab-help.php:279
+msgid "WP-Cron"
+msgstr ""
+
+#: includes/services/class-common-service.php:109
+msgid "WP_DEBUG"
+msgstr ""
+
+#: includes/services/class-common-service.php:117
+msgid "WP_DEBUG_DISPLAY"
+msgstr ""
+
+#: includes/services/class-common-service.php:113
+msgid "WP_DEBUG_LOG"
+msgstr ""
+
+#: templates/partials/tab-settings.php:18
+msgid "Warning"
+msgstr ""
+
+#: templates/partials/tab-help.php:180
+msgid "Warning:"
+msgstr ""
+
+#. 1: snapshot WordPress version, 2: current WordPress version.
+#: includes/admin/class-admin-page.php:251
+msgid "Warning: this snapshot was taken on WordPress %1$s, while the site currently runs WordPress %2$s. Restoring a snapshot across different WordPress versions may cause issues."
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:21
+msgid "Wednesday"
+msgstr ""
+
+#: includes/services/class-collections-service.php:90
+msgid "Weekly"
+msgstr ""
+
+#: templates/partials/tab-help.php:76
+msgid "What each tab does"
+msgstr ""
+
+#: templates/partials/tab-help.php:219
+msgid "What happens to other users?"
+msgstr ""
+
+#: templates/partials/tab-help.php:239
+msgid "What happens when I uninstall the plugin?"
+msgstr ""
+
+#: templates/partials/tab-help.php:211
+msgid "What is the difference between the database and files?"
+msgstr ""
+
+#: templates/partials/tab-settings.php:61
+msgid "When disabled, the panel always opens on the Reset tab for this user."
+msgstr ""
+
+#: templates/partials/tab-help.php:120
+msgid "When the count is 0 the action button is hidden because there is nothing to clean."
+msgstr ""
+
+#: templates/partials/tab-help.php:256
+msgid "Where WordPress stores your posts, pages, comments, users, settings and options."
+msgstr ""
+
+#: templates/partials/tab-help.php:166
+msgid "Which reset should I choose?"
+msgstr ""
+
+#: templates/partials/tab-help.php:227
+msgid "Why did my scheduled snapshot or collection not run on time?"
+msgstr ""
+
+#: templates/partials/tab-help.php:223
+msgid "Why is a tool button missing?"
+msgstr ""
+
+#: templates/partials/tab-help.php:207
+msgid "Will I lose my images, theme or plugins?"
+msgstr ""
+
+#: includes/services/class-common-service.php:81 templates/admin-page.php:57
+msgid "WordPress"
+msgstr ""
+
+#: includes/models/class-full-reset-runner.php:398
+msgid "WordPress could not be reinstalled."
+msgstr ""
+
+#: includes/services/class-common-service.php:84 templates/partials/tab-snapshots.php:126
+msgid "WordPress version"
+msgstr ""
+
+#: templates/partials/tab-help.php:280
+msgid "WordPress’s built-in scheduler. Scheduled snapshots and collections run through WP-Cron when the site receives traffic."
+msgstr ""
+
+#: templates/partials/tab-help.php:249
+msgid "Words you may not know (glossary)"
+msgstr ""
+
+#: templates/partials/tab-help.php:187
+msgid "Works like Site Reset, but you decide what happens to each theme, plugin, user and site setting. You can also choose which Mila WP Reset data survives and save the whole configuration under a name for later use."
+msgstr ""
+
+#: includes/services/class-common-service.php:135 includes/services/class-common-service.php:139 includes/services/class-common-service.php:143
+msgid "Yes"
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:239
+msgid "You"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:229
+msgid "You are about to perform a Full Reset. All database data and site files will be removed except administrator accounts and Mila WP Reset. This cannot be undone."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:228
+msgid "You are about to reset your database. All content, users except administrator accounts, and Mila WP Reset data will be removed. This cannot be undone."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:230
+msgid "You are about to run a custom reset using the options configured below. This cannot be undone."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:262
+msgid "You are about to run:"
+msgstr ""
+
+#: templates/partials/reset/custom-reset.php:330
+msgid "You can store the configuration above under a name and run it again later from “Saved Custom RESETs”."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:29
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: includes/services/class-collections-service.php:186
+msgid "You do not have permission to add one or more selected tools to a collection."
+msgstr ""
+
+#: includes/admin/class-download-handler.php:27
+msgid "You do not have permission to download snapshots."
+msgstr ""
+
+#: includes/services/class-full-reset-service.php:226
+msgid "You do not have permission to reset this site."
+msgstr ""
+
+#: includes/services/class-tools-service.php:134
+msgid "You do not have permission to run this tool."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:301
+msgid "activate"
+msgstr ""
+
+#: templates/partials/tab-help.php:180
+msgid "afterwards your site has no theme and no other plugins until you upload or install them again."
+msgstr ""
+
+#: includes/utils/class-time-formatter.php:34
+msgid "d"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:302
+msgid "deactivate"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:303
+msgid "delete"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:58
+msgid "e.g. Before plugin update"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:236
+msgid "e.g. Before theme update"
+msgstr ""
+
+#: templates/partials/tab-collections.php:99
+msgid "e.g. Weekly clean-up"
+msgstr ""
+
+#: includes/utils/class-time-formatter.php:35
+msgid "h"
+msgstr ""
+
+#: includes/utils/class-time-formatter.php:28
+msgid "just now"
+msgstr ""
+
+#: includes/utils/class-time-formatter.php:36
+msgid "m"
+msgstr ""
+
+#: includes/utils/class-time-formatter.php:33
+msgid "mo"
+msgstr ""
+
+#: templates/partials/tab-help.php:174
+msgid "posts, pages, media and comments, custom tables using the WordPress prefix, other users, and Mila WP Reset data including snapshots."
+msgstr ""
+
+#: templates/partials/tab-help.php:88
+msgid "rebuilds the database but keeps files, uploads, themes and plugins."
+msgstr ""
+
+#: templates/partials/tab-help.php:89
+msgid "removes database data and site files; only Administrator accounts and this plugin remain."
+msgstr ""
+
+#: includes/admin/class-admin-page.php:304 includes/admin/class-admin-page.php:318
+msgid "rows"
+msgstr ""
+
+#: includes/utils/class-time-formatter.php:37
+msgid "s"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:267
+msgid "the current theme will be deleted too"
+msgstr ""
+
+#: includes/admin/class-admin-page.php:266
+msgid "the current theme will be kept"
+msgstr ""
+
+#: templates/partials/tab-snapshots.php:204
+msgid "to"
+msgstr ""
+
+#: includes/utils/class-time-formatter.php:32
+msgid "y"
+msgstr ""
+
+#: templates/partials/tab-help.php:90
+msgid "you choose what happens to themes, plugins, users, site info and plugin data."
+msgstr ""
+
+#: templates/partials/tab-help.php:188
+msgid "you need fine control, for example keeping one editor account and activating a specific theme after the reset."
+msgstr ""
+
+#: templates/partials/tab-help.php:175
+msgid "you want a clean database but want to keep your images, theme and plugins."
+msgstr ""
+
+#: templates/partials/tab-help.php:181
+msgid "you want a completely clean installation, usually on a test or development site."
+msgstr ""
+
